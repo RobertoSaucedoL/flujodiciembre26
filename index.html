@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PORTA · ER + Flujo · PPTO 2027 · Escenarios 2026-2029</title>
+  <title>PORTA · Autopsia de caja 2025–2026 y plan 2027</title>
   <style>
     :root {
       --ink: #15212F;
@@ -1342,6 +1342,1115 @@
  .tables-stack{min-width:0}
 }
 
+#pm[hidden],#future[hidden],#pm [hidden]{display:none!important}
+#pm{font:500 13px/1.46 var(--sans);color:#15212F;font-variant-numeric:tabular-nums;background:#fff}
+#pm *{box-sizing:border-box}
+#pm .pmPage{max-width:1690px;margin:0 auto;padding:24px 3vw 42px}
+.pmFront,.pmSecond{display:grid;grid-template-columns:minmax(0,1fr);gap:15px}
+.pmSecond{margin-top:15px}
+.pmTop,.pmButtons,.pmPanelHead,.pmLegend,.pmLine,.pmTools,.pmNavBack{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pmTop{border-bottom:2px solid var(--ink);padding-bottom:15px}
+#pm h1,#pm h2,#pm h3,#pm p{margin:0}
+#pm h1{font-size:clamp(26px,2.45vw,39px);font-weight:770;letter-spacing:-.042em;line-height:1.18}
+.pmBrand{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:850;letter-spacing:.18em;margin-bottom:4px}
+.pmBrand i{height:2px;width:30px;background:#D98918}
+.pmBrand em{font-size:11px;font-weight:650;letter-spacing:.08em;font-style:normal;color:#2E3A47}
+.pmButtons{gap:9px;flex-wrap:wrap;justify-content:flex-end}
+.pmBtn,.pmLink,.pmEntry,.pmSwitch button{cursor:pointer;background:#fff;font:660 12px/1.36 var(--sans);color:#15212F;border:1px solid var(--line);border-radius:7px;padding:10px 14px;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.pmPrimary,.pmBtn.pmPrimary:hover{color:#fff;background:#2E3A47;border-color:#2E3A47}
+.pmBtn.pmPrimary:hover{background:#15212F}
+.pmBtn b{font-size:17px;line-height:1;color:#D98918}
+.pmLink{background:transparent;padding:3px 0;border:0;border-bottom:1.5px solid #D98918;border-radius:0;font-weight:680}
+.pmEntry{padding:6px 9px;gap:6px;justify-content:space-between;min-width:135px;font-weight:680}
+.pmEntry svg{color:#D98918}
+.pmEntry:hover,.pmBtn:hover,.pmSwitch button:hover{background:#D989180e;border-color:#D98918}
+#pm :is(button,input,select,summary):focus-visible,.pmNavBack button:focus-visible{outline:2px solid #D98918;outline-offset:2px}
+.pmNavBack{padding-bottom:13px;font-weight:600;font-size:12px;flex-wrap:wrap}
+.pmOverview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pmMetric,.pmPanel,.pmDetails{min-width:0;border:1px solid var(--line);border-radius:9px;background:#fff}
+.pmPanel{overflow:hidden}
+.pmMetric{padding:15px 17px;display:grid;align-content:start;gap:5px}
+.pmMetric>span,#pm h3{text-transform:uppercase;letter-spacing:.035em;font-weight:740;font-size:11.3px;color:#2E3A47}
+.pmMetric>strong{font-size:clamp(23px,2.15vw,36px);letter-spacing:-.04em;font-weight:770;line-height:1.18}
+.pmMetric>small{font-size:12px;font-weight:510}
+.pmMetric.pmSolid{background:#2E3A47;border-color:#2E3A47;color:white}
+.pmMetric.pmSolid span{color:white}
+.pmAccent{border-color:#D98918;background:#D989180a;box-shadow:inset 3px 0 #D98918}
+#pmTakeaway{display:flex;align-items:baseline;gap:5px 20px;flex-wrap:wrap;font-size:12.5px;padding-left:12px;border-left:3px solid #D98918;color:#2E3A47}
+#pmTakeaway strong{font-weight:735;color:#15212F}
+.pmHero{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(341px,1fr);gap:14px}
+.pmTrend{display:flex;flex-direction:column}
+.pmPanelHead{padding:12px 16px;border-bottom:1px solid var(--line);background:#fcfdfe}
+#pm h2{font-size:15px;font-weight:755;letter-spacing:-.018em;line-height:1.32}
+.pmPanelHead span,.pmDetails small{font-size:11.6px;font-weight:510;display:inline-block;margin-top:2px;color:#2E3A47}
+.pmPanelHead>strong{font-size:17px;white-space:nowrap}
+.pmSwitch{display:inline-flex;gap:2px;background:#8296A917;border:1px solid #8296A928;padding:3px;border-radius:8px;flex-shrink:0}
+.pmSwitch button{border:0;background:none;border-radius:6px;font-size:11.5px;padding:7px 12px}
+.pmSwitch button[aria-pressed=true]{background:#2E3A47;color:white}
+.pmLegend{justify-content:flex-start;gap:7px 20px;flex-wrap:wrap;padding:11px 15px 4px;font-size:11.6px;font-weight:585}
+.pmLegend span{display:inline-flex;align-items:center;gap:7px}
+.pmLegend i{display:inline-block;width:21px;border-top:3px solid #2E3A47;border-radius:1px}
+.pmLegend .pmOrange{border-color:#D98918}
+.pmLegend .pmGrey{border-color:#8296A9;border-top-style:dashed}
+.pmLegend .pmDot{height:10px;width:10px;border:2.5px solid #D98918;border-radius:50%}
+.pmLegend .pmActual{width:9px;height:9px;background:#15212F}
+.pmChartScroll{overflow-x:auto;scrollbar-width:thin;display:flex;align-items:center;flex:1;min-height:0}
+#pmChart{width:100%;min-width:815px;display:block;flex:0 0 auto;font-family:var(--sans)}
+#pmChart [data-pm-point]{cursor:crosshair;outline:none}
+#pmChart [data-pm-point]:focus-visible{fill:#D9891810;stroke:#D98918}
+#pmStrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(99px,1fr));gap:8px 0;margin:8px 13px 0;background:#8296A90e;padding:10px 0;border-radius:6px}
+#pmStrip>div{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:0 12px;border-right:1px solid var(--line)}
+#pmStrip>div:last-child{border:0}
+#pmStrip>div:first-child{border-left:3px solid #D98918}
+#pmStrip b{font-size:12.5px;letter-spacing:-.015em;font-weight:740}
+#pmStrip span{font-size:11.3px;color:#2E3A47}
+#pm .pmExplanation,.pmExplain{padding:11px 16px 14px;font-size:11.8px;line-height:1.55;color:#2E3A47}
+.pmLines{padding:6px 17px 12px}
+.pmLine{padding:10px 0;border-bottom:1px solid #8296A936;gap:8px}
+.pmLine span{font-size:12px}
+.pmLine strong{font-size:14px;white-space:nowrap}
+.pmLine.pmSubtotal{font-weight:700}
+.pmLine.pmTotal{background:#2E3A47;color:white;padding:12px;margin:2px -6px;border-radius:6px;font-weight:710}
+.pmLine.pmTotal strong{font-size:18px}
+.pmLine.pmReconcile{border-left:3px solid #D98918;border-bottom:none;padding:9px 11px;margin:7px -6px 0;font-weight:670;background:#D989180d}
+#pm .pmLines p{font-size:11.8px;color:#2E3A47;line-height:1.52;margin:10px 0}
+.pmDetails>summary{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:680;list-style:none;gap:12px;padding:11px 16px;cursor:pointer}
+.pmDetails>summary::-webkit-details-marker{display:none}
+.pmDetails small{margin:0 0 0 15px}
+.pmMore{font-size:11.7px;display:flex;gap:12px;align-items:center;white-space:nowrap}
+.pmMore:after{content:'+';color:#D98918;font-size:21px;line-height:1}
+.pmDetails[open] .pmMore:after{content:'−'}
+.pmWrap{min-width:0;max-width:100%;overflow:auto;scrollbar-width:thin}
+#pm table{width:100%;min-width:0;font-size:12px;border-collapse:separate;letter-spacing:-.005em}
+#pm th,#pm td{border-right:0;border-bottom:1px solid #8296A936;font-size:inherit;padding:8px 13px;line-height:1.36;text-align:right;white-space:nowrap}
+#pm td:first-child,#pm th:first-child{text-align:left;width:auto;min-width:0;max-width:none;font-weight:640;box-shadow:none}
+#pm th,#pm th:first-child{background:#2E3A47;color:#fff;text-transform:none;font-weight:660}
+#pm td:last-child,#pm td.pmBold{font-weight:700}
+#pm tbody tr:hover td{background:#8296A910}
+#pm tfoot td,#pm tfoot td:first-child{background:#8296A91a;font-weight:750}
+#pm td small{display:block;font-size:10.6px;font-weight:500;color:#2E3A47;margin-top:1px}
+#pm .pmDetails table{font-size:11.5px}
+.pmSales{display:grid;grid-template-columns:minmax(0,1fr);padding:16px}
+#pmSalesRead>div:last-child{border-right:0}
+#pmSalesRead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#pmSalesRead>div{display:grid;align-content:start;gap:4px;border-right:1px solid var(--line);padding:0 16px}
+#pmSalesRead>div:first-child{padding-left:0}
+#pmSalesRead b{font-size:17px;font-weight:735;letter-spacing:-.025em}
+#pmSalesRead span{font-size:11.7px;color:#2E3A47}
+.pmPair{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
+#pmDrivers td{padding-block:6px}
+#pmDrivers td:nth-child(3){font-size:11px}
+#pmDrivers td .pmDim{color:#2E3A47;font-weight:620;padding:3px 7px;border-radius:4px;background:#D9891817}
+#pmBalance{display:flex;flex-direction:column}
+#pmBalBody{flex:1}
+.pmAccount{padding:16px 18px;border-bottom:1px solid var(--line)}
+.pmAccount>b{display:block;font-size:22px;letter-spacing:-.03em;font-weight:745;margin-top:5px}
+#pm .pmAccount p{margin-top:5px;color:#2E3A47;line-height:1.52;font-size:12px}
+.pmBanks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.pmBanks>div{display:grid;gap:4px;border-left:3px solid var(--line);padding-left:10px}
+.pmBanks>div:last-child{border-color:#D98918}
+.pmBanks b{font-size:17px;font-weight:735}
+.pmBanks span{font-size:11.6px}
+
+
+
+
+
+
+
+#pmMath{display:grid;gap:10px}
+.pmTools{font-size:11.5px}
+#pmEditor{width:min(96vw,590px);max-height:92vh;padding:0;border:1px solid var(--line);box-shadow:0 20px 80px #15212f29;border-radius:13px;color:#15212F;background:#fff;overflow:auto}
+#pmEditor::backdrop{background:#15212f77;backdrop-filter:blur(3px)}
+#pmForm{padding:22px 24px}
+#pmForm header{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px}
+#pmForm h2{font-size:20px}
+#pmClose{border:none;font-size:25px;background:none;color:#2E3A47;line-height:1}
+#pmInputs{display:grid;gap:15px;min-width:0;padding:16px 0}
+.pmFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pmFields.pmMonths{grid-template-columns:repeat(3,minmax(0,1fr))}
+#pmForm label{display:grid;font-size:12px;gap:5px;font-weight:660;min-width:0}
+#pmForm label small{font-size:11px;font-weight:500}
+#pmForm input,#pmForm select{display:block;border:1px solid #8296A990;background:#fff;padding:10px;font-size:14px;font-weight:600;width:100%;min-width:0;color:#15212F;border-radius:6px}
+#pmForm input:disabled{background:#8296A912;opacity:.6}
+#pmForm p{color:#2E3A47;line-height:1.56;font-size:12.5px}
+.pmExample,#pmError:not(:empty){padding:10px 14px;font-weight:650;background:#8296A911;border-left:3px solid #D98918}
+#pmError:not(:empty){margin-bottom:12px;background:#D9891814}
+@media screen and (max-width:1230px){
+ #pm .pmPage{padding:20px 2vw 36px}
+ .pmHero{grid-template-columns:minmax(0,2.2fr) minmax(300px,1fr)}
+ #pmChart{min-width:710px}
+ #pmStrip{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .pmPair{grid-template-columns:minmax(0,1.27fr) minmax(0,1fr)}
+ #pm th,#pm td{padding-inline:8px}
+ #pm td .pmEntry{min-width:110px;font-size:11px}
+
+ #pmDrivers td:first-child{max-width:152px;white-space:normal}
+}
+@media screen and (max-width:1020px){
+ .pmHero,.pmPair,.pmSales{grid-template-columns:minmax(0,1fr)}
+ .pmPanelHead{flex-wrap:wrap}
+ #pmBridge .pmLine{padding-block:8px}
+ .pmOverview{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pmSales .pmBtn{justify-self:start}#pmSalesRead>div:last-child{border:0}
+
+ .pmTools{flex-wrap:wrap}
+}
+@media screen and (max-width:690px){
+ #pm .pmPage{padding:16px 12px 28px}
+ .pmTop{flex-wrap:wrap;gap:12px}
+ .pmButtons{gap:8px}
+ .pmFront,.pmSecond{gap:11px}
+ .pmOverview{gap:8px}
+ .pmMetric{padding:11px 10px;gap:6px}
+ .pmMetric>span{font-size:9.7px;line-height:1.34}
+ .pmMetric>strong{font-size:clamp(16px,5vw,22px)}
+ .pmMetric>small{font-size:10.5px}
+ .pmPanelHead{padding:10px 12px;gap:8px}
+ .pmSwitch{max-width:100%}.pmSwitch button{padding:8px 9px;font-size:11px}
+ .pmLegend{gap:6px 12px;font-size:10.6px}
+ #pmStrip{grid-template-columns:repeat(2,1fr);margin:6px 8px}
+ #pmStrip b{font-size:11.8px}
+ .pmDetails small{display:block;margin:3px 0 0}
+ #pmSalesRead{grid-template-columns:1fr;gap:13px}
+ #pmSalesRead>div{border-right:none;border-bottom:1px solid var(--line);padding:0 0 10px}
+ #pmDrivers th:nth-child(3),#pmDrivers tbody td:nth-child(3),#pmDrivers tfoot td:nth-child(2){display:none}
+ #pmDrivers th,#pmDrivers td{font-size:10.5px;padding-inline:5px}
+ #pmDrivers td:first-child{min-width:75px}
+ #pmDrivers td .pmEntry{min-width:0;font-size:10px;gap:3px;padding:7px 4px}
+ #pmDrivers td svg{width:11px}
+ #pmDrivers tfoot td:first-child{white-space:normal}
+
+ .pmBanks b{font-size:13px}
+ .pmBanks span,.pmBtn,.pmLink{font-size:11px}
+ #pmForm{padding:14px}#pmForm :is(input,select){font-size:16px}
+ .pmFields,.pmFields.pmMonths{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pmTools .pmButtons{justify-content:flex-start;gap:12px}
+}
+@media screen and (max-width:705px){
+ #pmChart{min-width:0}
+ .pmChartScroll{min-height:0;flex:initial}
+ #pmTakeaway{font-size:11.2px}
+ .pmEntry svg{flex-shrink:0}
+}
+@media print{
+ @page{size:A4 landscape;margin:7mm}
+ #pm{font-size:10px}
+ #pmTakeaway{font-size:10.5px}
+ #pm .pmPage{max-width:none;padding:0}
+ .pmTop{padding-bottom:9px}
+ #pm h1{font-size:24px}
+ .pmButtons,.pmTools,.pmNavBack,#pm .pmBtn,#pm .pmLink,.pmMore,.pmSwitch,.pmEntry svg,#pm details:not([open]){display:none!important}
+ .pmFront,.pmSecond{gap:10px}
+ .pmSecond{break-before:page;margin-top:0}
+ .pmHero{grid-template-columns:minmax(0,2.25fr) minmax(278px,1fr);gap:11px}
+ .pmChartScroll{overflow:visible}
+ #pmChart{min-width:0;width:100%}
+ .pmMetric{padding:8px 12px;gap:2px}
+ .pmMetric strong{font-size:22px}
+ .pmPanelHead{padding:9px 12px}
+ #pm h2{font-size:13px}
+ #pm .pmPanelHead span,.pmMetric>small,.pmMetric>span,#pm h3,#pm .pmExplanation,.pmLegend,#pm .pmLines p,.pmLine span,.pmExplain,#pm .pmAccount p,#pmSalesRead span{font-size:10px}
+ .pmLine{padding:8px 0}.pmLine strong{font-size:12px}
+ .pmLines{padding:4px 12px 9px}
+ #pmStrip{margin:5px 7px;padding-block:6px;gap:0}
+ #pmStrip>div{padding-inline:6px}
+ #pmStrip b,#pmStrip span{font-size:10px}
+ .pmSales{grid-template-columns:1fr;padding:11px}
+ .pmPair{grid-template-columns:1.25fr 1fr}
+ #pm th,#pm td,#pmDrivers td:nth-child(3){font-size:9px;padding:4px 7px}
+ .pmEntry{border:0;padding:0;font-size:9px;min-width:0}
+ .pmAccount{padding:9px 13px}
+ .pmAccount>b,.pmBanks b{font-size:14px}
+ .pmBanks{margin:4px 0}
+ .pmExplain{padding:6px 10px}
+
+
+
+ .pmWrap{overflow:visible}
+ #pm .pmDetails table{font-size:9px}
+ .pmPanel,.pmDetails{break-inside:avoid}
+}
+
+#pm{--ok:#18735b;--bad:#b94339}
+#pm #pmChart{min-width:0}
+#pm .pmK{white-space:nowrap}
+#pmTooling{display:grid;grid-template-columns:1.4fr 1fr 1fr 2.1fr;align-items:center;gap:12px 18px;padding:11px 16px;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;background:#8296A909}
+#pmTooling>div{display:grid;gap:2px}
+#pmTooling span{font-size:11px;color:#2E3A47;font-weight:680}
+#pmTooling strong{font-weight:770;font-size:20px;line-height:1.25;letter-spacing:-.025em}
+#pmTooling button{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:7px;background:white;border:1px solid var(--line);border-radius:6px;color:var(--ink);font:600 13px var(--sans);padding:10px}
+#pmTooling button:hover{border-color:var(--gold)}
+#pmTooling svg{color:var(--gold);flex:none}
+#pm #pmTooling p{font-size:11.5px;line-height:1.45;color:#2E3A47}
+@media screen and (max-width:1040px){
+ #pmTooling{grid-template-columns:1.2fr 1fr 1fr}
+ #pm #pmTooling p{grid-column:1/-1}
+}
+@media screen and (max-width:670px){
+ #pmTooling{grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+ #pmTooling>div{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}
+ #pmTooling strong{font-size:17px}
+ #pmTooling button{font-size:11px;padding:8px 5px;gap:3px;flex-wrap:wrap}
+ #pmTooling svg{width:11px}
+}
+@media print{
+ #pmTooling{padding:6px 10px;gap:10px}
+ #pmTooling button{padding:5px 7px;font-size:11px;cursor:auto;border:0;background:none}
+ #pmTooling svg{display:none}
+ #pmTooling span,#pm #pmTooling p{font-size:9px}
+ #pmTooling strong{font-size:14px}
+}
+.pmReason{display:grid;text-align:left;width:100%;margin-top:9px;gap:3px 7px;align-items:center;grid-template-columns:1fr auto;cursor:pointer;border:1px solid var(--line);border-radius:6px;background:#fff;padding:8px 11px;font:550 11.3px/1.35 var(--sans);color:#2E3A47}
+.pmReason b{grid-column:1;font-size:12px;color:#15212F}
+.pmReason svg{grid-column:2;grid-row:1/3;color:#D98918}
+.pmReason:hover{border-color:#D98918}
+.pmActions{display:flex;gap:6px 12px;justify-content:space-between;flex-wrap:wrap}
+.pmActions .pmLink{font-size:11px}
+@media print{#pm .pmReason{display:none}}
+#pmStory,#pmStory>div:first-child,#pmReview,.pmBlockFoot,.pmBlockTitle,.pmSteps{display:flex;align-items:center;gap:10px}
+#pmStory{justify-content:space-between;flex-wrap:wrap}
+#pm #pmStory h2{font-size:18px;letter-spacing:-.035em}
+#pmStory>div:first-child>span{font-size:12px;color:#2E3A47}
+#pmReview{padding:5px 10px;border:none;background:#b943390b;color:var(--ink);border-radius:6px;font:620 11.5px var(--sans);cursor:pointer}
+.pmStatus{display:inline-flex;gap:5px;align-items:center;font-size:10.5px;font-weight:680;white-space:nowrap}
+.pmStatus i{height:8px;width:8px;flex:none;background:#8296A9;border-radius:50%}
+.pmStatus.ok i{background:var(--ok)}
+.pmStatus.warn i{background:#D98918}
+.pmStatus.bad i{background:var(--bad)}
+.pmStatus.bad{color:var(--bad)}
+#pm .pmOverview{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px 14px}
+.pmBlock{position:relative;display:grid;gap:4px;min-width:0;padding:12px 11px 10px;cursor:pointer;border:1px solid var(--line);border-radius:9px;text-align:left;font:550 12px/1.3 var(--sans);color:#15212F;background:white;transition:border-color .12s,box-shadow .12s}
+.pmBlockTitle{font-size:clamp(11px,.88vw,14px);font-weight:720;letter-spacing:-.018em;gap:6px;margin-bottom:3px}
+.pmBlockTitle em{font-size:10.5px;font-style:normal;font-weight:780;padding:3px 5px;border-radius:4px;background:#8296A922}
+.pmBlock:not(:first-child):before{content:"";width:6px;height:6px;position:absolute;top:47%;left:-13px;border-top:2px solid #8296A9;border-right:2px solid #8296A9;transform:rotate(45deg)}
+.pmMove{font-size:12px;color:#2E3A47;font-weight:620}
+.pmEnd{font-size:clamp(20px,1.85vw,31px);letter-spacing:-.041em;line-height:1.16}
+.pmEnd b{font-weight:775}
+.pmBlockFoot{justify-content:space-between;font-size:10.4px;font-weight:570;gap:4px;flex-wrap:wrap}
+.pmBlockSpread{font-size:10.1px;line-height:1.33;font-weight:630;color:#2E3A47}
+.pmDistribution{margin-top:10px;border-left:3px solid #D98918;padding:7px 10px;display:grid;gap:3px;font-size:11.5px;background:#D989180d}
+.pmDistribution strong{font-size:13px}
+@media screen and (min-width:671px),print{
+ .pmBlock{grid-template-rows:auto auto auto auto minmax(0,1fr)}
+ @supports(grid-template-rows:subgrid){
+  .pmBlock{grid-row:span 5;grid-template-rows:subgrid}
+ }
+}
+.pmBlock.pmRoot,.pmRoot .pmMove{color:white}
+.pmRoot{background:#2E3A47;border-color:#2E3A47}
+.pmBlock[aria-pressed=true],.pmBlock:hover{border-color:#D98918;box-shadow:0 0 0 1px #D98918}
+.pmBlock[aria-pressed=true]:not(.pmRoot){background:#D989180c}
+.pmBlock[aria-pressed=true] .pmBlockTitle em{background:#D98918;color:#15212F}
+.pmBlock.later{background:#f5f7f9;color:#465868}
+#pmTakeaway{border:none;padding-left:0;align-items:center;gap:15px;font-size:12px}
+#pmTakeaway strong{font-size:13px}
+.pmGap{flex:1;min-width:220px;display:flex;gap:2px;border-radius:5px;overflow:hidden}
+.pmGap span{background:#2E3A47;text-align:center;font-size:11.2px;line-height:1.2;color:#fff;font-weight:675;padding:6px 2px;white-space:nowrap}
+.pmGap span+span{background:#D98918;color:#15212F}
+.pmSteps{gap:4px}
+.pmSteps button{cursor:pointer;border:1px solid var(--line);color:var(--ink);background:#fff;font:600 22px/1 var(--sans);border-radius:5px;width:28px;height:28px;padding:0 0 3px}
+.pmSteps button:hover{border-color:var(--gold)}
+.pmSteps button:disabled{opacity:.35;cursor:default}
+.pmCheckPage{display:grid;gap:15px;grid-template-columns:minmax(0,1fr);margin-top:15px}
+.pmStockGrid{display:grid;grid-template-columns:1.32fr 1fr 1fr;align-items:stretch}
+.pmStockGrid>div{min-width:0;padding:12px 17px;display:grid;gap:7px;align-content:center}
+.pmStockGrid>div+div{border-left:1px solid var(--line)}
+#pmInvChart{display:block;width:100%;max-height:156px;fill:#2E3A47;font-size:11.5px;overflow:visible}
+.pmStockGrid .pmLegend{padding:0;font-size:11px}
+.pmStockGrid strong{font-size:clamp(18px,1.58vw,28px);line-height:1.2;letter-spacing:-.035em;font-weight:760}
+.pmStockGrid strong small{background:#D989181b;font-size:.66em;padding:2px 5px;display:inline-block;border-radius:4px;vertical-align:middle;letter-spacing:0}
+#pm .pmStockGrid p{font-size:12px;color:#2E3A47;line-height:1.48}
+@media screen and (max-width:1220px){
+ .pmBlock{padding:11px 9px}.pmBlockTitle{gap:5px}
+ #pmStory>div:first-child{flex-wrap:wrap;gap:5px}
+ .pmBlockFoot,.pmStatus{font-size:10px}
+ .pmBlockFoot{gap:2px}
+}
+@media screen and (min-width:671px) and (max-width:1120px){
+ #pm .pmOverview{grid-template-columns:repeat(12,minmax(0,1fr));gap:8px}
+ #pm .pmBlock{grid-column:span 3}
+ #pm .pmBlock:nth-child(n+5){grid-column:span 4}
+ .pmBlock{padding:10px 13px;row-gap:3px}
+ .pmBlock:before{display:none}
+}
+@media screen and (max-width:980px){
+ .pmStockGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pmStockGrid>div:first-child{grid-column:1/-1}
+ .pmStockGrid>div+div{border-top:1px solid var(--line)}
+ .pmGap{flex-basis:100%;order:3}
+ #pmTakeaway{justify-content:space-between;gap:7px}
+}
+@media screen and (max-width:670px){
+ #pm #pmStory h2{font-size:16px}
+ #pmStory>div:first-child>span{font-size:11.5px}
+ #pm #pmOverview{grid-template-columns:1fr;gap:5px}
+ #pm .pmBlock{grid-column:1;display:grid;grid-template-columns:minmax(0,1fr) 24% 30%;align-items:center;gap:0 4px;padding:7px 9px;border-radius:6px}
+ .pmBlockTitle{margin:0;font-size:11px;grid-row:1;grid-column:1}
+ .pmMove{font-size:10.4px;grid-column:2;grid-row:1/3;text-align:right}
+ .pmBlockTitle em{padding:1px 3px;font-size:9px}
+ .pmEnd{font-size:clamp(13px,3.85vw,18px);grid-column:3;grid-row:1;text-align:right}
+ .pmBlockFoot{grid-column:1/-1;grid-row:2;flex-direction:row-reverse;font-size:9px;padding-left:21px}
+ .pmBlockFoot .pmStatus{font-size:9px}
+ .pmBlockSpread{grid-column:1/-1;grid-row:3;margin-left:21px;font-size:9.4px}
+ .pmStatus i{width:6px;height:6px}
+ #pmTakeaway{display:grid;grid-template-columns:minmax(0,1fr)}
+ .pmGap{order:0}
+ .pmStockGrid{grid-template-columns:1fr}
+ .pmStockGrid>div+div{border-left:none}
+ .pmStockGrid>div{padding:13px 11px}
+ #pmReview{font-size:10.5px}
+}
+@media print{
+ #pmStory>div:first-child>span,.pmSteps{display:none}
+ #pm #pmStory h2{font-size:14px}
+ .pmFront,.pmSecond{gap:7px}
+ #pm .pmOverview{gap:2px 6px}
+ .pmBlock{padding:5px 6px;gap:2px}
+ .pmBlock:before{display:none}
+ .pmBlockTitle{margin-bottom:2px;font-size:9.4px;gap:4px}
+ .pmBlockSpread{font-size:8px}
+ .pmBlockFoot,.pmMove,.pmStatus,.pmGap span,#pmTakeaway,#pmTakeaway strong{font-size:9px}
+ .pmEnd{font-size:19px}
+ .pmCheckPage{break-before:page;margin-top:0;gap:7px}
+ #pm #pmStock .pmPanelHead{padding:4px 8px}
+ #pmInvChart{max-height:78px}
+ .pmStockGrid>div{padding:5px 10px;gap:3px}
+ .pmStockGrid strong{font-size:14px}
+ #pm .pmStockGrid p,.pmStockGrid .pmLegend{font-size:9px;line-height:1.26}
+ #pm .pmAccount p{line-height:1.3}
+ .pmAccount{padding:6px 9px}
+ .pmBanks{margin:2px 0}
+ .pmSales{padding:8px 10px}
+ #pmSalesRead b{font-size:13px}
+}
+
+#pm .pmPaymentArea{min-width:0}
+#pm #pmMatrix,#pm #pmSchedule{border:0;border-radius:0;min-width:0}
+#pm #pmMatrix{border-bottom:1px solid var(--line)}
+#pm .mxTop{display:grid;grid-template-columns:minmax(240px,1.55fr) 1fr 1fr 1.12fr;align-items:stretch;color:#15212F}
+#pm .mxTop>div{display:flex;flex-direction:column;gap:4px;justify-content:center;padding:15px 19px}
+#pm .mxTop>div+div{border-left:1px solid var(--line);text-align:right}
+#pm .mxTop>div:last-child{background:#2E3A47;color:white;box-shadow:inset 4px 0 #D98918}
+#pm .mxTop span{font-size:12px;font-weight:560}
+#pm .mxTop strong{font-size:clamp(15px,1.48vw,24px);letter-spacing:-.03em;font-weight:745}
+#pm .mxExplain{background:#f3f6f8;font-size:12px;padding:10px 18px;line-height:1.5}
+#pm .mxMonths{width:100%;min-width:1050px}
+#pm .mxMonths :is(th,td){font-size:clamp(10px,.795vw,13px);line-height:1.28;padding:8px 5px}
+#pm .mxMonths :is(th,td):first-child{padding-left:14px;width:15%}
+#pm .mxMonths td.mxYear{border-inline:1px solid #8296A94A;font-weight:715}
+#pm .mxMonths tbody tr:not([class*="hs"]) .mxYear{background:#f5f8fb}
+#pm .mxMonths tbody tr:not([class*="hs"]) .mxFull{background:#fff8ee}
+#pm .mxMonths thead .mxYear{color:#fff;background:#15212F}
+#pm .mxMonths th.mxFull,#pm .mxMonths .hsHeavy .mxFull{background:#D98918;color:#15212F;padding-right:12px}
+#pm .mxMonths .hsHeavy td{color:white}
+#pm .mxMonths .hsAmber td.mxYear,#pm .mxMonths .hsAmber td.mxFull{color:transparent}
+#pm #pmRefs{border:0;border-top:1px solid var(--line);border-radius:0}
+#pm #pmRefs summary{padding:11px 15px;font-size:12px}
+#pm #pmRefs table{min-width:900px}
+#pm .mxMonths td button:hover{color:#9d5c05}
+@media screen and (max-width:980px){
+ #pm .mxTop{grid-template-columns:1fr 1fr 1.25fr}
+ #pm .mxTop>div:first-child{grid-column:1/-1}
+ #pm .mxTop>div{padding:10px 12px}
+ #pm .mxTop>div:nth-child(2){border:0;text-align:left}
+}
+@media screen and (max-width:670px){
+ #pm .pmBlock:before{display:none}
+ #pm .mxTop{grid-template-columns:1fr 1fr}
+ #pm .mxTop>div:last-child{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}
+ #pm .mxTop>div{padding:9px 11px}
+ #pm .mxTop span,#pm .mxExplain{font-size:11px}
+ #pm .mxExplain{padding:10px 12px}
+ #pm .mxMonths td button{white-space:normal}
+ #pm .mxMonths :is(th,td):first-child{width:115px;max-width:115px;white-space:normal;padding-left:8px}
+}
+@media print{
+ #pm .pmPaymentArea{overflow:visible;break-inside:avoid}
+ #pm .mxMonths{min-width:0}
+ #pm .mxTop>div{padding:11px 14px}
+ #pm .mxTop strong{font-size:18px}
+ #pm .mxTop span,#pm .mxExplain{font-size:10.7px}
+ #pm .mxMonths :is(td,th):first-child{position:static}
+ #pm .pmPaymentArea .printCopy{border:0;box-shadow:none}
+ #pm .pmPaymentArea .hsFoot{font-size:10px;padding:8px 12px}
+ #pm .pmPaymentArea .hsTable td button{color:#15212F}
+}
+
+#pmReported .pmBtn{padding:7px 11px}
+.fcGrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:stretch}
+.fcGrid>div:first-child{display:grid;align-content:center;gap:4px;min-width:0;padding:0 11px 10px}
+#fcTrend{width:100%;max-height:235px;display:block}
+.fcIssues{display:grid;border-left:1px solid var(--line)}
+.fcIssues>div{padding:10px 17px;display:grid;gap:3px 12px;grid-template-columns:1fr auto;align-items:center}
+.fcIssues>div+div{border-top:1px solid var(--line)}
+.fcIssues .pmStatus{font-size:12px;white-space:normal}
+.fcIssues strong{font-size:16px;letter-spacing:-.02em}
+#pm .fcIssues p{grid-column:1/-1;font-size:11.8px;color:#2E3A47}
+#pm #fcTable{min-width:940px;font-size:clamp(10.5px,.83vw,13px)}
+#pm #fcTable :is(th,td){padding:6px 8px}
+#pm #fcTable :is(th,td):first-child{width:18%;position:sticky;left:0;padding-left:14px}
+#pm #fcTable .fcDark td{background:#2E3A47;color:white;font-weight:730}
+#pm #fcTable .fcGold td{background:#fdf4e6;font-weight:730}
+#pm #fcTable .fcBlue td{background:#eff3f6;font-weight:710}
+#pm #fcTable td.fcRed{background:#fff0ed;color:var(--bad);font-weight:750}
+.fcExplain,#pm #pmDue p{font-size:11px;line-height:1.45;color:#2E3A47;padding:10px 15px}
+#pmDue{padding:15px 18px;border-top:1px solid var(--line);background:#8296A90b}
+.pmDueHead{display:flex;align-items:center;gap:5px 20px;flex-wrap:wrap}
+.pmDueHead>span{font-size:11px}
+.pmDueRun{display:grid;grid-template-columns:1fr auto 1fr auto 1.1fr 1.25fr;gap:8px 22px;margin-top:12px;align-items:center}
+.pmDueRun>div{display:grid;gap:4px;align-content:center;padding:0 2px}
+.pmDueRun em{font-size:24px;font-weight:600;font-style:normal}
+.pmDueRun span,.pmDueRun select{font:600 11.5px/1.3 var(--sans);color:#2E3A47}
+.pmDueRun select{width:fit-content;min-width:0;max-width:100%;padding:3px 6px;background:white;border:1px solid var(--line);border-radius:5px}
+.pmDueRun b{font-size:clamp(17px,1.53vw,26px);letter-spacing:-.034em;font-weight:765}
+.pmDueRun .pmDueResult{padding:12px 16px;background:#2E3A47;border-radius:7px;color:white}
+.pmDueResult span{color:white}
+.pmDueRun .pmDueFunds{padding-left:15px;border-left:3px solid #D98918;font-size:12px}
+#pm #pmDue p{padding:10px 0 0}
+@media screen and (max-width:1050px){
+ .pmDueRun{gap:12px}
+ .fcGrid{grid-template-columns:minmax(0,1fr)}
+ .fcIssues{grid-template-columns:repeat(3,minmax(0,1fr));border-left:0;border-top:1px solid var(--line)}
+ .fcIssues>div{grid-template-columns:minmax(0,1fr);align-content:start;gap:7px}
+ .fcIssues>div+div{border-left:1px solid var(--line);border-top:0}
+ .pmDueRun{grid-template-columns:1fr auto 1fr auto 1.1fr}
+ .pmDueRun .pmDueFunds{grid-column:1/-1;grid-template-columns:auto auto auto}
+}
+@media screen and (max-width:690px){
+ .fcIssues{grid-template-columns:1fr}
+ .fcIssues>div{grid-template-columns:1fr auto;padding:11px}
+ .fcIssues>div+div{border-top:1px solid var(--line)}
+ #pm #fcTable :is(td,th):first-child{max-width:124px;white-space:normal;padding-left:7px}
+ .pmDueRun{grid-template-columns:1fr;gap:10px}
+ .pmDueRun>div{display:flex;align-items:center;justify-content:space-between}
+ .pmDueRun em{display:none}
+ .pmDueRun .pmDueFunds{display:grid;grid-template-columns:1fr}
+ #pmDue{padding:12px}
+ .pmDueRun .pmDueResult{padding:10px}
+}
+@media print{
+ #pm #pmMatrix:not([data-expanded="true"]){display:block!important}
+ #pm .pmCheckPage{display:block;break-before:page;zoom:.92}
+ #pm #pmMatrix{break-before:auto;margin-bottom:9px}
+ #pmReported .pmPanelHead{padding:6px 10px}
+ #pmReported .pmPanelHead>div{display:flex;align-items:center;gap:16px}
+ .fcIssues>div{padding:5px 9px}
+ .fcIssues .pmStatus,#pm .fcIssues p,.fcExplain,#pm #pmDue p,.pmDueHead span,.pmDueRun span,.pmDueRun select,.pmDueRun .pmDueFunds{font-size:9px}
+ #fcTrend{max-height:152px}
+ .fcIssues strong{font-size:11px}
+ #pm #fcTable{min-width:0}
+ #pm #fcTable :is(td,th){font-size:8.4px;padding:3px}
+ #pm #fcTable :is(th,td):first-child{position:static}
+ #pmDue,.fcExplain{padding:6px 10px}
+ .pmDueRun{margin-top:5px}
+ .pmDueRun b{font-size:14px}
+ .pmDueRun .pmDueResult{padding:6px 10px}
+ #pm #pmDue p{padding-top:6px}
+ .pmFront,.pmSecond{zoom:.935}
+ .pmFront .pmHero{grid-template-columns:minmax(0,2.1fr) minmax(295px,1fr)}
+ .pmFront #pmChart{max-height:240px}
+ .pmFront .pmLines .pmLine{padding-block:6px}
+ .pmFront .pmPanelHead,.pmSecond .pmPanelHead{padding:6px 11px}
+ .pmFront #pm .pmExplanation,.pmFront .pmLegend{padding-block:6px 3px}
+ .pmSecond .pmPair #pmBalBody .pmAccount{padding:5px 8px}
+ #pm .pmSecond #pmBalBody .pmAccount p{margin-top:2px}
+}
+.pmFcNote{display:flex;align-items:center;gap:15px;background:#D989180b;border-top:1px solid var(--line);padding:10px 15px;font-size:11.8px}
+.pmFcNote span{flex-shrink:0}
+@media screen and (max-width:690px){.pmFcNote{display:grid;gap:5px}}
+@media print{.pmFcNote{font-size:9px;padding:5px 10px}}
+
+#pmHistory,.pmStart{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.hsLead,.hsLine,.hsFact,.hsTools,.hsFoot,.hsPay>span{display:flex;align-items:center;justify-content:space-between;gap:8px 15px}
+#pm .hsLead h2{font-size:clamp(17px,1.45vw,24px);letter-spacing:-.03em}
+.hsLead,.hsLine,.hsTools{flex-wrap:wrap}
+.hsCards,.hsMain,.hsNarrative,.hsPays,.erBoxes,.erNotes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.hsCard,.hsPay{display:grid;gap:4px;border:1px solid var(--line);padding:14px 16px;border-radius:8px}
+.hsCard>span,.hsDue>span,.erBoxes span{font-size:11.2px;text-transform:uppercase;font-weight:720;letter-spacing:.025em}
+.hsCard b,.hsDue>b{font-size:clamp(23px,2vw,32px);font-weight:780;letter-spacing:-.035em;line-height:1.23}
+.hsCard small,.hsPay small,.hsCaution,.hsLine>span,.hsFoot,.hsFact span,.hsCut p,.hsNarrative p,.erNotes p{font-size:11.7px;line-height:1.48}
+.hsFirst{background:var(--ink-2);color:#fff}
+.hsFocus{background:#D989180c;border-color:#D98918;box-shadow:inset 3px 0 #D98918}
+.hsMain{grid-template-columns:minmax(0,2.5fr) minmax(315px,1fr)}
+.hsMain>section{display:flex;flex-direction:column}
+.hsScroll{overflow-x:auto;scrollbar-width:thin;display:grid;align-items:center;flex:1}
+#hsChart{width:100%;min-width:760px;display:block}
+#hsChart rect[data-hm]{cursor:crosshair}
+#hsChart rect[data-hm]:focus-visible{outline:none;stroke:#D98918}
+#hsSpot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:9px 0;border-left:3px solid #D98918;margin:0 14px;background:#8296A910}
+#hsSpot div{display:grid;gap:2px;border-right:1px solid var(--line);padding:0 12px;font-size:11.3px}
+#hsSpot b{font-size:12.6px}
+#hsSpot div:last-child{border:none}
+#pm #hsExplain,#pm .hsCut p,.erFoot{font-size:11.4px;padding:9px 15px;line-height:1.45;color:#2E3A47}
+.hsCut{display:flex;flex-direction:column}
+.hsDue,.hsBalance{padding:12px 17px;display:grid;gap:5px;border-bottom:1px solid var(--line);flex:1}
+.hsBalance h3{margin-bottom:4px!important}
+.hsFact b{font-size:13px}
+.hsFunding{background:#D98918;height:6px;border-radius:4px;overflow:hidden;margin:4px 0}
+.hsFunding i{display:block;height:100%;background:#2E3A47}
+.hsNarrative{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:13px 0;background:#8296A90d;border:1px solid var(--line);border-radius:8px}
+.hsNarrative>div{border-left:3px solid #8296A9;padding:1px 13px;margin:0 10px}
+.hsNarrative>div+div{border-color:var(--bad)}
+.hsNarrative>div:last-child{border-color:#D98918}
+#pm .hsNarrative p{margin-top:4px}
+.hsLine{justify-content:flex-start;margin-top:4px}
+.hsLine>b{margin-left:auto;font-size:18px;letter-spacing:-.03em}
+.hsPays{grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+.hsPay{font:inherit;color:inherit;text-align:left;cursor:pointer;background:#fff;align-content:start;gap:6px;padding:11px 12px;transition:background .12s}
+.hsPay:hover{background:#D989180b;border-color:#D98918}
+.hsPay>span{font-size:11.5px;font-weight:705;justify-content:flex-start;gap:6px;letter-spacing:-.02em}
+.hsPay em{font-style:normal;background:#8296A91c;padding:3px 5px;border-radius:3px;font-size:10px}
+.hsPay svg{color:#D98918;margin-left:auto;flex:none}
+.hsPay b{font-size:clamp(17px,1.48vw,25px);letter-spacing:-.03em;font-weight:750}
+.hsPay small{font-size:10.7px}
+#pm .hsCaution{font-size:11.4px;margin-top:-6px}
+#pm #pmBudgetCase{margin-top:15px}
+#pmBudgetCase .pmFront{padding:0}
+#pm #pmHistory[hidden],#pm #pmTakeaway[hidden]{display:none!important}
+#pm .pmHeading p{font-size:12px;color:#2E3A47;margin-top:5px}
+#pm .pmHeading h1{font-size:clamp(23px,2.12vw,35px)}
+#pm #pmBalBody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#pm #pmBalBody>.pmWrap{grid-column:1/-1}
+#pm .pmAccount+.pmAccount{border-left:1px solid var(--line)}
+#pm #paymentEditor{border:none;border-radius:0;border-top:1px solid var(--line)}
+#pm #pmBalBody .pmBanks b{font-size:14px}
+@media screen and (max-width:1080px){
+ #pm #pmBalBody{grid-template-columns:minmax(0,1fr)}
+ #pm .pmAccount+.pmAccount{border-left:0}
+}
+#pm #pmBudgetCase .pmEnd{font-size:clamp(14px,1.42vw,22px)}
+#pm #pmBudgetCase .pmBlockTitle{margin-bottom:5px}
+#pm .hsTable{min-width:980px;table-layout:auto;font-size:clamp(10.5px,.83vw,13px)}
+#pm .hsTable :is(td,th){padding:7px 6px}
+#pm .hsTable :is(td,th):first-child{position:sticky;z-index:1;left:0;padding-left:13px;border-right:1px solid var(--line);width:15%}
+#pm .hsTable td:first-child{background:white}
+#pm .hsTable td:last-child{padding-right:12px;font-weight:730}
+#pm .hsTable td.hsZero{color:#8296A9}
+#pm .hsTable .hsBand td{background:#edf2f6;font-weight:700}
+#pm .hsTable .hsHeavy td{color:white;background:#2E3A47;font-weight:750}
+#pm .hsTable .hsHeavy td small{color:white}
+#pm .hsTable .hsAmber td{background:#fff5e6;font-weight:750}
+#pm .hsTable td button{cursor:pointer;padding:0;border:none;font:inherit;display:inline-flex;gap:8px;align-items:center;color:#15212F;background:transparent}
+#pm .hsTable td button svg{color:#D98918;width:12px}
+.hsFoot{padding:11px 15px;gap:24px}
+.hsFoot div{flex-shrink:0;display:grid;justify-items:end;border-left:2px solid #D98918;padding-left:19px}
+.hsFoot b{font-size:15px}
+.hsFoot small{font-size:11.4px}
+.schedulePick{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-top:8px}
+#pmForm .schedulePick label{display:flex;align-items:center;cursor:pointer;justify-content:center;gap:4px;background:#8296A911;padding:7px 4px;border-radius:5px;border:1px solid var(--line)}
+#pmForm .schedulePick label:has(:checked){background:#fff6e8;border-color:#D98918}
+#pmForm .schedulePick input{accent-color:#2E3A47;width:14px;height:14px;padding:0;margin:0}
+.erBoxes{padding:13px 15px}
+.erBoxes div{display:grid;gap:3px;border-left:3px solid #8296A9;padding-left:12px}
+.erBoxes div:nth-child(3){border-color:#D98918}
+.erBoxes div:last-child{border-color:var(--ok)}
+.erBoxes strong{font-size:21px;letter-spacing:-.03em;font-weight:760}
+.erBoxes small{font-size:11.2px}
+#pm .hsTable.erCompare{min-width:780px}
+#pm .hsTable.erCompare td{font-size:12.1px;padding:5px 12px}
+#pm .hsTable.erMonth :is(th,td){font-size:clamp(9px,.76vw,12.2px);padding:5px}
+#pm .hsTable.erMonth td small{font-size:10px}
+#pm .hsTable .erSub td{font-weight:535;color:#2E3A47}
+#pm .hsTable .erSub td:first-child{padding-left:25px}
+#pm .hsTable .erChange{font-weight:740}
+#pm .hsTable .erPos{color:var(--ok)}
+#pm .hsTable .erNeg{color:var(--bad)}
+#pm .hsTable .hsHeavy .erChange{color:white}
+.erDec{border-left:2px solid #D9891877}
+.erNotes{grid-template-columns:1fr 1fr;background:#8296A90d;gap:22px;padding:12px 16px}
+.erNotes button{font-size:11px;padding-bottom:0}
+#pm #pmER,#pm #pmReported,#pm #pmSchedule,#pm #pmStory{scroll-margin-top:12px}
+.erBreak{border-top:1px solid var(--line);background:#fff9ef;padding:11px 16px;font-size:12px}
+#pm .erBreak p{margin-top:5px}
+.printCopy,.paperPages{display:none}
+@media screen and (max-width:1250px){
+ .hsPays{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hsCard{padding:11px}.hsCard span{font-size:10px}
+ .hsMain .pmPanelHead{flex-wrap:wrap}
+ #hsChart{min-width:700px}
+}
+@media screen and (max-width:980px){
+ .hsCards,.erBoxes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hsMain{grid-template-columns:1fr}
+ .hsCut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hsCut .pmPanelHead,.hsCut p{grid-column:1/-1}
+ .hsNarrative{grid-template-columns:1fr;gap:12px}
+}
+@media screen and (max-width:690px){
+ .hsCards,.hsPays{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .hsCard b,.hsDue>b{font-size:18px}
+ .hsCard small,.hsPay small,.hsLine span{font-size:10.5px}
+ .hsCard span{font-size:9px}
+ .hsMain .pmSwitch button{font-size:10.4px;padding:7px}
+ #hsSpot{grid-template-columns:1fr 1fr;gap:8px}#hsSpot b{font-size:11px}
+ .hsCut,.erNotes{grid-template-columns:1fr}
+ #hsSales{font-size:10.8px;line-height:1.5;text-align:left}
+ .hsLine>b{margin-left:0}
+ .hsPay{padding:9px}.hsPay>span{font-size:10.7px}
+ .hsFoot{flex-wrap:wrap;gap:10px}
+ .schedulePick{grid-template-columns:repeat(4,1fr)}
+ #pm .hsTable td:first-child{min-width:105px;max-width:128px;white-space:normal;padding-left:6px}
+ #pm .hsTable td button{text-align:left;gap:4px}
+ .erBoxes strong{font-size:17px}.erBoxes span{font-size:10px}
+ #pm #pmBudgetCase .pmBlockTitle{margin-bottom:0}
+ #pm .pmBlock .pmEnd{grid-column:2/-1}
+}
+@media print{
+ .pmStart,#pmHistory{gap:8px}
+ #pm .pmStart{zoom:.9}
+ #pm .hsMain .hsCut{display:flex!important;visibility:visible!important}
+ #pm .hsMain .hsCut{position:static!important;width:auto!important;height:auto!important}
+ #pm .hsMain .hsScroll{max-height:205px}
+ #pm #pmHistory{gap:7px}
+ #pm .hsDue,#pm .hsBalance{gap:3px;padding:6px 10px}
+ #pm .hsLine>span{display:none}
+ #pm .hsDue .hsFunding{margin-block:2px}
+ #pm .hsNarrative{padding:6px 0}
+ #pm .paperPages,#pm .printCopy{display:block}
+ #pm #pmSchedule,#pm #pmNotes{display:none!important}
+ #pm #pmBudgetCase{display:block!important;break-before:auto;break-inside:avoid;margin-top:7px;zoom:.95}
+ #pm #pmBudgetCase .pmSales{padding:9px 14px}
+ #pm #pmSalesRead>div:last-child{border-right:0}
+ #pm .pmHeading h1{font-size:23px}
+ #pm #pmBudgetCase .pmHero{grid-template-columns:minmax(0,2.35fr) minmax(273px,1fr)}
+ #pm #pmBudgetCase .pmBlock{padding:9px 7px}
+ #pm #pmBudgetCase .pmEnd{font-size:17px}
+ #pm #pmBudgetCase .pmBlockTitle{font-size:10px}
+ #pm #pmBudgetCase #pmChart{max-height:265px}
+ #pm #pmBalBody .pmAccount{padding:10px}
+ #pm #pmBalBody .pmBanks b{font-size:12px}
+ #pm .pmCheckPage{display:block!important;zoom:.94!important}
+ #pm #pmER,#pm #pmReported,#pm .paperPages>.printCopy{break-before:page!important}
+ #pm #hsPrint25,#pm #hsPrint26{margin-top:11px}
+ #pm #hsPrint25,#pm #hsPrint26{margin-bottom:15px}
+ #pm #hsPrint25 .hsTable :is(th,td),#pm #hsPrint26 .hsTable :is(th,td){font-size:9.4px;padding:3px 4px}
+ #pm #hsPrint25 .pmPanelHead,#pm #hsPrint26 .pmPanelHead{padding:7px 10px}
+ #pm #hsCycle{padding:10px 14px;border-left:3px solid var(--gold);background:#fff8ed;font-size:10px}
+ #pm #hsCycle p+p{margin-top:4px}
+ .erBreak{font-size:9.3px;padding:7px 10px}
+ #pm .paperTitle{display:flex;gap:12px;align-items:center;padding:9px 10px}
+ #pm #pmER .hsTable :is(th,td){font-size:10.5px;padding:4px 9px}
+ #pm #pmER .erFoot,#pm #pmER .erNotes p{font-size:10px}
+ #pm #hsAnnex{zoom:.912}
+ #pm #hsAnnex .hsTable.erMonth :is(th,td){font-size:9.5px;line-height:1.2;padding:3.5px 4px}
+ #pm #hsAnnex .hsTable.erMonth td small{font-size:8.4px;margin:1px 0 0}
+ #pm #hsAnnex .hsTable.erMonth td:first-child{width:auto}
+ #pm #hsAnnex .planPrint .paperTitle{padding:5px 9px}
+ #pm #hsAnnex .planPrint table :is(td,th){font-size:8.9px;padding:2.5px 4px;line-height:1.18}
+ #pm #hsAnnex .planPrint table :is(td,th):first-child{position:static;max-width:none}
+ #pm #hsAnnex .planPrint .ppEr :is(td,th):first-child{width:128px;white-space:normal}
+ #pm #hsAnnex .planPrint .ppStock tr.extended{display:none}
+ #pm #hsAnnex .planPrint .ppLoan time b{display:none}
+ #pm #hsAnnex .planPrint .major td,#pm #hsAnnex .planPrint .target td{background:#edf2f6;font-weight:730}
+ #pm #hsAnnex .planPrint .final td{background:#2E3A47;color:#fff;font-weight:735}
+ #pm #hsAnnex .planPrint .pptoPct{font-size:7.2px;display:block;line-height:1.07;color:inherit}
+ #pmHistory #hsSales{display:inline-flex!important}
+ .hsLead #hsSales{font-size:10px}
+ .hsLead h2{font-size:16px!important}
+ .hsCard{padding:8px 11px}.hsCard>span,.hsDue>span,.hsCard small,.hsFact span,.hsNarrative p,.hsPay small,.hsLine>span,.hsFoot,.erNotes p,#pm #hsExplain,#pm .hsCut p,.erFoot{font-size:9px}
+ .hsCard b,.hsDue>b{font-size:19px}
+ .hsMain .pmPanelHead{padding:6px 9px}
+ .hsScroll{overflow:visible}#hsChart{min-width:0;width:100%;max-height:205px}
+ .hsDue,.hsBalance{padding:6px 11px;gap:3px}
+ .hsFact b{font-size:10px}
+ .hsNarrative{padding:6px 0}
+ .hsNarrative>div{padding-left:9px;margin-inline:6px}
+ .hsPay{padding:7px;gap:2px}
+ .hsPay b{font-size:15px}.hsPay>span{font-size:9px}
+ .hsPay svg,.hsTable button svg{display:none}
+ #pm .hsCaution,#pm #hsSpot :is(span,b){font-size:9px}
+ #pm .pmCheckPage{display:flex;flex-direction:column;gap:9px;zoom:.95}
+ #pm #pmER{order:3;break-before:page}
+ #pm #pmReported{order:2}
+ #pm .hsTable{min-width:0}
+ #pm .hsTable :is(td,th),#pm .hsTable.erMonth :is(td,th),#pm .hsTable.erCompare :is(td,th){font-size:9px;padding:3px 5px;line-height:1.18}
+ #pm .hsTable :is(td,th):first-child{position:static}
+ #pm .hsTable td small,#pm .hsTable.erMonth td small{font-size:8px}
+ .hsFoot{padding:5px 10px}
+ .erBoxes strong{font-size:16px}
+ .erBoxes small{font-size:10px}
+ #pmBudgetCase[open]{break-before:page;break-inside:auto}
+ #pm #pmReported .pmPanelHead,#pm .pmSecond .pmPanelHead{padding:11px 15px}
+ #pm #pmReported #fcTrend{max-height:230px}
+ #pm #pmReported .fcIssues>div{padding:12px 16px;gap:6px 10px}
+ #pm #pmReported .fcIssues strong{font-size:15px}
+ #pm #pmReported :is(.fcIssues p,.pmFcNote,.fcExplain,.pmStatus,#pmDue p,.pmDueHead span,.pmDueRun span,.pmDueRun select,.pmDueRun .pmDueFunds){font-size:11.3px;line-height:1.45}
+ #pm #pmReported #fcTable :is(th,td){font-size:10.5px;padding:6px 8px}
+ #pm #pmReported :is(.fcExplain,.pmFcNote,#pmDue){padding:11px 15px}
+ #pm #pmReported .pmDueRun b{font-size:17px}
+ #pm .pmSecond{gap:15px;zoom:1}
+ #pm #pmBalance :is(td,th){padding:8px 13px;font-size:12px}
+ #pm #pmBalBody .pmAccount{padding:14px 16px}
+ #pm #pmBalBody .pmBanks b,#pm #pmStock .pmStockGrid strong{font-size:17px}
+ #pm #pmBalBody .pmAccount p,#pm #pmStock .pmStockGrid p,#pm #pmStock .pmLegend,#pm .pmSecond .pmPanelHead span,#pm #pmPlanKeys span{font-size:11.7px;line-height:1.45}
+ #pm #pmStock .pmPanelHead{padding:11px 15px}
+ #pm #pmStock .pmStockGrid>div{padding:12px 15px;gap:7px}
+ #pm #pmStock #pmInvChart{max-height:150px}
+}
+
+#pm .salesBand{height:6px;background:#edf2f6;border-radius:3px;overflow:hidden;display:flex;margin:3px 0}
+#pm .salesBand i:first-child{background:#526b82}
+#pm .salesBand i+i{flex:1}
+#pm .payGroup{min-width:0}
+#pm .payIntro{display:flex;gap:14px;align-items:center;margin:0 1px 9px;flex-wrap:wrap}
+#pm .payIntro span{font-size:11.8px;color:#45576a}
+#pm .payIntro .pmLink{margin-left:auto}
+#pm #pmOverview{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px}
+#pm .payCard{cursor:pointer;user-select:none;min-width:0;padding:0 10px 6px;border:1px solid #8296A947;border-top:4px solid var(--concept);border-radius:8px;background:#fff;display:flex;flex-direction:column}
+#pm .payHead{display:grid;align-content:space-between;gap:7px;cursor:pointer;padding:10px 0 9px;flex:1}
+#pm .payHead span{display:flex;align-items:center;gap:6px;font-size:clamp(10.5px,.83vw,13.5px);font-weight:685;line-height:1.2}
+#pm .payHead strong{font-weight:755;letter-spacing:-.038em;font-size:clamp(15px,1.254vw,21px);white-space:nowrap}
+#pm [data-show]{width:14px;height:14px;cursor:pointer;flex:none;margin:0;accent-color:var(--concept)}
+#pm .payCard.lineOn,#pm .payCard:hover{background:color-mix(in srgb,var(--concept) 6%,white);border-color:var(--concept)}
+#pm .payYear{display:flex;align-items:center;gap:5px;line-height:1.3;width:100%;padding:5px 0;font:555 clamp(9px,.72vw,11.7px) var(--sans);color:#2E3A47;background:none;border:none;border-top:1px solid #8296A93b;letter-spacing:-.01em}
+#pm .payYear b{margin-left:auto;font-weight:675}
+#pm .payCard:has(input:focus-visible){outline:2px solid var(--concept);outline-offset:3px}
+#pm .pmToggle{display:inline-flex;gap:5px;align-items:center;cursor:pointer;font-weight:620}
+#pm .pmToggle i{width:15px;border-color:var(--concept)}
+#pm .pmToggle:has([data-show="base"]) i{border-top-style:dashed}
+#pm .pmToggle:not(.lineOn){color:#627282}
+#pm .pmToggle:not(.lineOn) i{opacity:.4}
+#pm .pmChartScroll{padding-top:3px}
+#pm #pmStrip{grid-template-columns:repeat(auto-fit,minmax(108px,1fr))}
+#pm #pmStrip>div{padding-inline:8px}
+#pm #pmStrip b{font-size:clamp(10.6px,.82vw,13px)}
+#pm #pmStrip span{font-size:10.6px}
+#pm #pmStrip .pmPicked{display:flex;flex-direction:row;gap:5px 15px;flex-wrap:wrap;justify-content:flex-start;grid-column:1/-1;border-top:1px solid #8296A939;padding-top:6px}
+#pm #pmStrip .pmPicked span{display:inline-flex;align-items:center;gap:5px}
+#pm #pmStrip .pmPicked i{width:8px;height:8px;border-radius:50%;background:var(--concept)}
+#pm .pmHero{grid-template-columns:minmax(0,2.32fr) minmax(335px,1fr)}
+#pm .pmLines{padding:4px 14px 10px}
+#pm .pmLines .pmLine{padding-block:7px}
+#pm .pmLines .pmLine.pmTotal{padding-block:10px}
+#pm .pmLines p{font-size:11.1px;margin:7px 0}
+#pm .pmLines .pmActions{margin-top:7px}
+#pm #pmBridge{display:flex;flex-direction:column}
+#pm #pmBridge .pmLines{display:flex;flex-direction:column;flex:1}
+#pm #pmBridge .payBars{display:grid;grid-template-rows:repeat(8,auto);align-items:center;flex:1;gap:8px;padding:9px 0 14px}
+#pm #pmBridge .payBar{display:grid;gap:2px;font-size:clamp(11px,.84vw,13px);color:#2E3A47;line-height:1.3;font-weight:585}
+#pm .payBar>div{display:flex;align-items:center;gap:10px;justify-content:space-between}
+#pm .payBar b{font-weight:690;text-align:right;color:#15212F;white-space:nowrap}
+#pm .payBar small{font-size:10.8px;font-weight:650;text-align:right;min-width:43px}
+#pm .payBar i,#pm .payBar s{height:6px;border-radius:3px;display:block;background:#edf1f5}
+#pm .payBar i{flex:1}
+#pm .payBar s{background:var(--concept)}
+#pm .pmAreaKey::before{content:"";width:16px;height:10px;background:#f9e8cf;border:1px solid #daa453;border-radius:2px}
+#pm #pmStrip .pmImpactCell{background:#fff1dc}
+#pm #pmStrip .pmAdjustedCell b{color:#8C5006}
+#pm #pmStrip .pmSpentCell b{color:#126850}
+#pm #pmChartNote:empty{display:none}
+#pm #pmBudgetCase #pmStrip:has(.pmImpactCell){grid-template-columns:repeat(6,minmax(0,1fr))}
+@media screen and (max-width:1190px) and (min-width:706px){#pm #pmBudgetCase #pmStrip:has(.pmImpactCell){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media screen and (max-width:705px){#pm #pmBudgetCase #pmStrip:has(.pmImpactCell){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{
+ #pm #pmBridge .payBars{gap:5px;padding:8px 0}
+ #pm #pmBridge .payBar{font-size:10.6px;gap:1px}
+ #pm .payBar small{font-size:9.5px}
+ #pm .payBar i,#pm .payBar s{height:5px}
+}
+@media screen and (min-width:1121px) and (max-width:1330px){
+ #pm .payCard{padding-inline:7px}
+ #pm .payYear{gap:2px;font-size:9.2px}
+ #pm .payHead strong{font-size:1.19vw}
+}
+@media screen and (max-width:1120px){
+ #pm #pmOverview{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #pm .payYear{font-size:11px}
+ #pm .payHead span{font-size:12px}
+ #pm .payHead strong{font-size:17px}
+}
+@media screen and (max-width:980px){
+ #pm .pmHero{grid-template-columns:minmax(0,1fr)}
+}
+@media screen and (max-width:705px){
+ #pm .payIntro{gap:5px 8px}
+ #pm .payIntro span{order:3;font-size:11px}
+ #pm .payIntro h2{font-size:14px}
+ #pm .payIntro .pmLink{font-size:10px}
+ #pm #pmOverview{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #pm .payCard{padding:0 8px 3px}
+ #pm .payHead{gap:5px;padding:7px 0}
+ #pm .payHead span{font-size:11.3px}
+ #pm .payHead strong{font-size:clamp(14px,4.15vw,17px)}
+ #pm .payYear{font-size:10.4px;gap:3px}
+ #pm #pmStrip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #pm #pmStrip .pmPicked{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:6px 1px 0;gap:7px}
+ #pm #pmStrip .pmPicked span{display:grid;grid-template-columns:auto 1fr}
+ #pm #pmStrip .pmPicked b{grid-column:2}
+ #pm .pmLegend{gap:7px 12px}
+ #pm .pmToggle{font-size:10.4px}
+ #pm .pmToggle i{width:12px}
+}
+@media print{
+ #pm .payIntro span,#pm [data-show],#pm .pmToggle:not(.lineOn),#pm #pmStrip .pmPicked{display:none!important}
+ #pm .payIntro{margin-bottom:5px}
+ #pm .payIntro h2{font-size:14px}
+ #pm .payCard{padding:0 7px 4px}
+ #pm .payHead{padding:7px 0;gap:4px}
+ #pm .payHead strong{font-size:14px}
+ #pm .payHead span{font-size:10px}
+ #pm .payYear{font-size:9px;gap:3px;padding:4px 0}
+ #pm .payBars{gap:6px;padding:7px 0}
+ #pm #pmBudgetCase .pmHero{grid-template-columns:minmax(0,2.42fr) minmax(300px,1fr)}
+ #pm #pmBudgetCase #pmChart{max-height:320px}
+ #pm .pmLines .pmLine{padding-block:5px}
+ #pm .pmLines .pmLine span,#pm .pmLines p{font-size:10px}
+ #pm .pmLines .pmLine strong{font-size:12px}
+ #pm .pmLine.pmTotal strong{font-size:15px}
+ #pm #pmStrip{grid-template-columns:repeat(auto-fit,minmax(94px,1fr))}
+ #pm #pmStrip b,#pm #pmStrip span{font-size:9.5px}
+ #pm .pmSecond{gap:9px;zoom:.953}
+ #pm .pmSecond #pmDue{padding:9px 13px}
+ #pm .pmSecond #pmDue p{font-size:10px}
+ #pm .pmSecond #pmDue .pmDueRun b{font-size:14px}
+ #pm .pmSecond #pmInvChart{max-height:120px}
+ #pm .pmSecond #pmStock .pmStockGrid>div{padding:8px 14px}
+}
+@media screen and (min-width:981px), print{ #pm .erBoxes{grid-template-columns:repeat(5,minmax(0,1fr))} }
+@media print{#pm #pmER .hsTable.erCompare :is(th,td){padding-block:6px}#pm #pmER .erBoxes strong{font-size:18px}}
+#pm .payHead strong{font-size:clamp(13px,1.09vw,18px);font-variant-numeric:tabular-nums}
+#pm .payCard{padding-inline:8px}
+#pm .payYear{font-size:clamp(9px,.68vw,11px);gap:3px}
+#pm .payHead span{font-size:clamp(10.2px,.765vw,13px)}
+#pm [data-pay="paid"] .payHead strong{color:#126850}
+#pm #pmStrip .pmPicked{gap:6px 14px}
+#pm #pmStrip>div:not(.pmPicked):has(+.pmPicked){border-right:none}
+@media screen and (max-width:1240px) and (min-width:706px){
+ #pm #pmOverview{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #pm .payHead{display:flex;align-items:center;justify-content:space-between}
+ #pm .payYear{font-size:10px}
+}
+@media screen and (max-width:705px){
+ #pm .payHead strong{font-size:clamp(12.5px,4vw,17px)}
+ #pm [data-pay="paid"]{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+ #pm [data-pay="paid"] .payHead{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}
+ #pm .payYear{font-size:10px}
+}
+@media print{
+ #pm .payHead strong{font-size:12.7px}
+ #pm .payCard{padding-inline:5px}
+ #pm .payYear{font-size:8.9px}
+ #pm .payHead span{font-size:9.2px}
+ #pm #pmStrip span{font-size:9px}
+}
+@media screen and (min-width:1241px){
+ #pm .payCard:is([data-pay="paid"],[data-pay="leasing"]) .payHead strong{font-size:clamp(11px,.98vw,17px)}
+ #pm #pmOverview{grid-template-columns:repeat(8,minmax(0,1fr)) minmax(0,1.065fr)}
+}
+#pm .pmTrend .pmPanelHead{flex-wrap:wrap}
+#pm #pmStrip .pmDueCell{background:#f1f4f7}
+#pm #pmStrip .pmDueCell b{color:#2E3A47}
+#pm #pmStrip .pmDueCell.pmSurplus{background:#E5F4EF}
+#pm #pmStrip .pmDueCell.pmSurplus b{color:#125E4D}
+#pm #pmStrip .pmAdjustedCell{background:#2E3A47}
+#pm #pmStrip .pmAdjustedCell b,#pm #pmStrip .pmAdjustedCell span{color:white}
+#pm #pmStrip .pmImpactCell{background:#f1f4f7}
+#pm #pmBudgetCase #pmStrip:has(.pmAdjustedCell)>div:not(.pmPicked){padding-block:6px}
+#pm #pmBudgetCase #pmStrip:has(.pmAdjustedCell){padding-block:0}
+@media print{
+ #pm #pmBudgetCase #pmStrip:has(.pmAdjustedCell)>div:not(.pmPicked){padding:5px 6px}
+}
+#pm #pmStrip .pmPicked span{font-variant-numeric:tabular-nums}
+#pm #pmStrip .pmPicked span b{font-weight:735}
+@media print{
+ #pm #pmBudgetCase #pmStrip .pmPicked{display:flex!important;gap:4px 12px;padding:5px 7px 0;flex-wrap:wrap}
+ #pm #pmBudgetCase #pmStrip .pmPicked span,#pm #pmBudgetCase #pmStrip .pmPicked b{font-size:9.4px}
+}
+
+
+#pm .pmStart{display:grid;grid-template-columns:minmax(0,1fr);gap:15px}
+#pm #pmPair{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:stretch;gap:13px}
+#pm #pmPair .pmPanelHead{padding:12px 14px;min-height:71px}
+#pm #pmPair .pmPanelHead h2{font-size:18px}
+#pm #pmPair .pmPanelHead strong{font-size:23px;letter-spacing:-.03em}
+#pm #pmPair table{font-size:clamp(10.5px,.795vw,13px)}
+#pm #pmPair :is(th,td){padding:9px 8px;line-height:1.34}
+#pm #pmDestinations{min-width:707px;font-variant-numeric:tabular-nums}
+#pm #pmDestinations :is(th,td):first-child{padding-left:11px}
+#pm #pmDestinations :is(th,td):last-child{font-weight:715;padding-right:11px}
+#pm #pmDestinations td:nth-child(4){font-size:.94em}
+#pm #pmDestinations td:nth-child(5){font-weight:680}
+#pm #pmDestinations i{display:inline-block;height:10px;width:4px;border-radius:2px;background:var(--concept);margin-right:6px}
+#pm #pmDestinations em{font-size:10px;background:#fff3da;color:#6e460d;padding:3px 5px;border-radius:4px;font-style:normal;font-weight:670}
+#pm #pmDestinations .whereSub td{background:#edf2f6;font-weight:710}
+#pm #pmDestinations .whereNet td{background:#2E3A47;color:white;font-weight:720;padding-block:11px}
+#pm #pmDestinations .whereNet td:last-child{background:#D98918;color:#15212F}
+.whereEdit{border:none;background:none;font:inherit;font-weight:650;display:inline-flex;align-items:center;gap:4px;padding:2px 0;color:#15212F;cursor:pointer}
+.whereEdit svg{width:10px;height:10px;color:#ac690d}
+.whereEdit:hover{color:#9b5e0d}
+.whereNote{font-size:11.8px;line-height:1.55;padding:13px 15px}
+#pm #pmPair #pmBalBody{display:flex;flex-direction:column}
+#pm #pmPair .pmAccount{padding:15px 14px;flex:1}
+#pm #pmPair .pmAccount:last-child{border-bottom:0}
+#pm #pmPair .pmBanks b{font-size:16px}
+#pm #pmPair #pmBalance table{min-width:385px}
+#pm #pmPair #pmBalance :is(td,th):first-child{padding-left:13px}
+#pm #pmPair #pmBalance :is(td,th):last-child{padding-right:13px;font-weight:720}
+#pm #pmPair #pmBalance tfoot td{background:#edf2f6;color:#15212F}
+#dueTrial{width:min(1050px,94vw);margin:auto;border:1px solid #d8e0e7;border-radius:12px;padding:0;color:#15212F;background:white}
+#dueTrial::backdrop{background:#15212f69}
+#dueTrial form{padding:10px 15px;text-align:right}
+@media screen and (max-width:1240px){
+ #pm #pmPair{grid-template-columns:minmax(0,1fr)}
+ #pm #pmPair #pmBalBody{display:grid;grid-template-columns:1fr 1fr}
+ #pm #pmPair table{font-size:12px}
+}
+@media screen and (max-width:920px){
+
+ #pm #pmPair #pmBalBody{display:flex}
+ #pm #pmPair #pmDestinations :is(td,th):first-child{position:sticky;left:0}
+ #pm #pmPair #pmDestinations tr[data-dest] td:first-child{background:white}
+}
+@media screen and (max-width:690px){
+ #pm #pmPair .pmPanelHead h2{font-size:14px}
+ #pm #pmPair .pmPanelHead{gap:6px;padding:9px}
+ #pm #pmPair .pmPanelHead strong{font-size:14px}
+ #pm #pmPair table{font-size:10.6px}
+ #pm #pmPair #pmBalance table{min-width:0}
+ #pm #pmPair #pmBalance :is(td,th){padding:7px 4px;font-size:9.6px}
+ #pm #pmPair #pmBalance :is(td,th):first-child{padding-left:8px;white-space:normal}
+ #pm #pmPair .pmBanks b{font-size:13px}
+}
+@media print{
+ #pm .pmStart{zoom:.908;gap:11px;break-inside:avoid}
+ #pm #pmPair table{table-layout:auto!important}
+ #pm #pmPair :is(th,td){text-overflow:clip;max-width:none!important;overflow:visible}
+ #pm #pmPair #pmDestinations td:first-child{width:24%;white-space:normal}
+ #pm #pmPair #pmBalance :is(td,th):first-child{width:33%;white-space:normal}
+ #pm #pmBudgetCase{break-before:page!important;margin-top:0}
+ #pm #pmPair .pmPanelHead{padding:10px 12px;min-height:61px}
+ #pm #pmPair .pmPanelHead h2{font-size:15.5px}
+ #pm #pmPair .pmPanelHead strong{font-size:19px}
+ #pm #pmPair #pmDestinations,#pm #pmPair #pmBalance table{min-width:0}
+ #pm #pmPair #pmDestinations :is(td,th){font-size:10.4px;padding:10px 5px}
+ #pm #pmPair #pmBalance :is(td,th){font-size:10.6px;padding:10px 7px}
+ #pm #pmPair #pmBalance .pmAccount p,#pm .whereNote{font-size:11.65px}
+ #pm #pmPair #pmBalance .pmBanks b{font-size:14px}
+ #pm #pmPair #pmBalance .pmBanks span{font-size:9.4px}
+ .whereEdit svg,#dueTrial{display:none!important}
+ #pm .pmSecond{display:none!important}
+ #pm .pmStart #pmStock{break-inside:avoid}
+ #pm .pmStart #pmStock .pmStockGrid>div{padding:7px 11px}
+ #pm .pmStart #pmStock #pmInvChart{max-height:104px}
+ #pm .pmStart #pmStock .pmStockGrid p{font-size:10px}
+ #pm #hsPrint25 .hsTable :is(td,th),#pm #hsPrint26 .hsTable :is(td,th){padding:3.9px 4px}
+ #pm #hsPrint25,#pm #hsPrint26{margin-block:4px 13px}
+ #pm .pmPaymentArea .hsFoot{padding:5px 10px}
+ #pm .pmPaymentArea .pmPanelHead{padding:5px 10px}
+ #pm .pmStart #pmStock .pmPanelHead{padding:7px 10px}
+}
+
+/* Comparativo del mismo periodo en los dos ejercicios. */
+#pm .erSummary{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:15px;padding:17px 19px;color:#15212f}
+#pm .erSummary strong{font-size:clamp(25px,2.23vw,35px);letter-spacing:-.04em;line-height:1.15;color:#9a5904}
+#pm .erSummary div{display:grid;gap:3px;line-height:1.4}
+#pm .erSummary span{font-size:11.8px;color:#2e3a47}
+#pm .erSummary b{font-size:13.4px;font-weight:705}
+#pm .erSummary .erRate{border-left:2px solid #8296a9;padding-inline:15px}
+#pm .erRate:last-child{border-color:#d98918}
+#pm .erSummary .erRate b{font-size:19px;line-height:1.2}
+#pm .erLayout{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(350px,1fr);gap:16px;align-items:start}
+#pm #pmER .erCompare{min-width:0;width:100%;table-layout:fixed}
+#pm #pmER .erCompare :is(th,td){font-size:clamp(11.8px,.86vw,14px);padding:6px 14px}
+#pm #pmER .erCompare :is(th,td):first-child{width:34%;min-width:0;white-space:normal;position:static}
+#pm #pmER .erCompare th,#pm .erFactorsHead{padding:10px 14px;background:#2E3A47;color:white;font-size:12px;line-height:1.36;font-weight:680}
+#pm #pmER .erCompare .erSub td:first-child{padding-left:22px}
+#pm .erCompare [data-er-key="payroll"] td:first-child,#pm .erCompare [data-er-key="freight"] td:first-child,#pm .erCompare [data-er-key="finance"] td:first-child{border-left:4px solid #D98918}
+#pm .erCompare [data-er-key="other"] td:first-child{border-left:4px solid #14765F}
+#pm .erFactors{min-width:0;margin:0;border-left:1px solid var(--line);display:flex;flex-direction:column;align-self:stretch}
+#pm .erCostList{display:grid;grid-template-columns:1fr;flex:1;align-content:stretch;max-height:635px}
+#pm .erCost{align-content:center}
+#pm .erCost{display:grid;gap:5px;padding:12px 18px 11px;border-bottom:1px solid var(--line);--trend:#d98918}
+#pm .erCost.steady{--trend:#14765F}
+#pm .erCostName{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px}
+#pm .erCostName strong{padding:3px 8px;font-size:12.5px;line-height:1.3;color:#884b00;background:#fff1de;border-radius:5px;font-weight:740}
+#pm .steady .erCostName strong{color:#0d644e;background:#e4f3ee}
+#pm .erTrack{display:grid;grid-template-columns:36px 1fr 52px;align-items:center;font-size:11.6px;line-height:1.3;gap:5px}
+#pm .erTrack i,#pm .erTrack s{height:8px;display:block;border-radius:2px;background:#edf2f6}
+#pm .erTrack s{background:#8296A9}
+#pm .erTrack+.erTrack s{background:var(--trend)}
+#pm .erTrack b{text-align:right}
+#pm .erGrowth{font-size:11.5px;color:#2e3a47}
+#pm .erUnits{font-size:10.6px;line-height:1.4;padding:9px 17px;color:#45566a}
+@media screen and (max-width:1100px){
+ #pm .erLayout{grid-template-columns:minmax(0,1fr);gap:0}
+ #pm .erFactors{border:0}
+ #pm .erCostList{grid-template-columns:1fr 1fr}
+ #pm .erCost:nth-child(odd){border-right:1px solid var(--line)}
+ #pm .erSummary{gap:12px}
+ #pm .erSummary .erRate{padding-inline:9px}
+}
+@media screen and (max-width:700px){
+ #pm .erLayout{display:flex;flex-direction:column}
+ #pm .erFactors{order:-1;width:100%}
+ #pm .erCost{padding:10px 8px}
+ #pm .erTrack{font-size:10px;grid-template-columns:28px 1fr 38px}
+ #pm .erCostName{display:grid;gap:4px;font-size:11.3px;min-height:48px;align-content:space-between}
+ #pm .erCostName strong{font-size:10.2px;justify-self:start}
+ #pm .erGrowth,#pm .erUnits{font-size:10px}
+ #pm .erSummary{grid-template-columns:1fr 1fr;padding:12px}
+ #pm .erSummary strong{grid-column:1/-1}
+ #pm .erSummary>div:first-of-type{grid-column:1/-1}
+ #pm .erSummary b{font-size:12px}
+ #pm .erSummary span{font-size:10.6px}
+ #pm .erSummary .erRate b{font-size:15px}
+ #pm #pmER .erCompare :is(th,td){font-size:clamp(8.4px,2.23vw,11.4px);white-space:normal;padding:6px 3px}
+ #pm #pmER .erCompare :is(th,td):first-child{width:26%;overflow-wrap:anywhere;padding-left:4px}
+ #pm #pmER .erCompare .erSub td:first-child{padding-left:7px}
+ #pm #pmER .erCompare td small{font-size:9px}
+ #pm #pmER .erCompare td:not(:first-child){white-space:nowrap;letter-spacing:-.025em}
+ #pm .erLayout>.pmWrap{width:100%}
+ #pm #pmER .erCompare{min-width:344px}
+}
+@media print{
+ #pm .erSummary{padding:12px 16px}
+ #pm .erSummary strong{font-size:29px}
+ #pm .erSummary b{font-size:12px}
+ #pm .erSummary .erRate b{font-size:17px}
+ #pm .erSummary span{font-size:10.8px}
+ #pm .erLayout{grid-template-columns:minmax(0,1.64fr) minmax(0,1fr);gap:12px}
+ #pm #pmER .erCompare :is(td,th){font-size:11.6px;line-height:1.25;padding:7px 11px;overflow:visible;max-width:none}
+ #pm #pmER .erCompare td small{font-size:10px;line-height:1.15}
+ #pm #pmER .erCompare th,#pm .erFactorsHead{font-size:11.5px;line-height:1.35;padding:9px 11px}
+ #pm .erCost{padding:12px 15px;gap:5px}
+ #pm .erTrack{font-size:11px}
+ #pm .erGrowth{font-size:11px}
+ #pm .erUnits{font-size:10px}
+}
+#pm #pmPair #pmBalBody{display:grid;grid-template-columns:1fr}
+#pm #pmPair .pmAccount.currentDebt{padding:13px 14px;background:#fff}
+#pm .debtTotal,#pm .debtCut{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#pm .debtTotal{font-weight:720;font-size:13px}
+#pm .debtTotal b{font-size:16px;white-space:nowrap}
+#pm .debtScale{height:9px;background:#8296A9;border-radius:3px;margin:10px 0;overflow:hidden}
+#pm .debtScale i{height:100%;display:block;background:#D98918}
+#pm .debtCut>div{display:grid;gap:2px}
+#pm .debtCut>div:last-child{text-align:right}
+#pm .debtCut span{font-weight:630;font-size:11.8px}
+#pm .debtCut b{font-size:16px}
+#pm .debtTotal b{color:#985700}
+#pm .debtCut>div:first-child b{color:#2E3A47}
+#pm #pmBalBody .debtCaption{font-size:11.5px;margin-top:8px;line-height:1.45}
+#pm #pmPair .pmAccount.bankBlock{border-left:none}
+#pm #pmPair .pmAccount.wcBlock{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-block:10px;background:#f5f8fa}
+#pm #pmPair .pmAccount.wcBlock b{font-size:15px;margin:0}
+#pm #pmOverview{grid-template-columns:repeat(8,minmax(0,1fr))}
+#pm #pmBridge .payBars{grid-template-rows:repeat(7,auto)}
+@media screen and (max-width:1190px) and (min-width:706px){#pm #pmOverview{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media screen and (max-width:705px){
+ #pm #pmOverview{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #pm [data-pay="paid"]{display:flex;grid-column:auto}
+ #pm [data-pay="paid"] .payHead{display:grid}
+ #pm .debtTotal,#pm .debtCut span{font-size:10.7px}
+ #pm .debtTotal b,#pm .debtCut b{font-size:13.3px}
+}
+@media print{
+ #pm #pmPair .pmAccount.currentDebt,#pm #pmPair .pmAccount.bankBlock{padding:10px 12px}
+ #pm #pmPair .debtTotal,#pm #pmPair .debtCut span{font-size:10.8px}
+ #pm #pmPair .debtTotal b,#pm #pmPair .debtCut b{font-size:14px}
+}
+
 </style>
 <script id="licencia" type="text/plain">Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)
 
@@ -1438,8 +2547,72 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.</script>
 </head>
 <body>
-  <div class="app">
+<div id="pm">
+ <div class="pmPage">
+  <div class="pmStart">
+   <header class="pmTop">
+    <div class="pmHeading"><span class="pmBrand">PORTA <i></i> <em>2025 · 2026</em></span><h1>Simulador</h1></div>
+    <div class="pmButtons"><button type="button" id="pmPrint" class="pmBtn">Guardar PDF</button><button type="button" class="pmBtn pmPrimary" id="goFuture">Ver plan 2027 <b aria-hidden="true">→</b></button></div>
+   </header>
+   <section id="pmHistory" hidden></section>
+   <div id="pmPair" class="pmPair">
+    <section class="pmPanel" id="pmMatrix"></section>
+    <section class="pmPanel" id="pmBalance">
+     <div class="pmPanelHead"><div><h2>Lo que muestra el balance</h2><span>Balance a noviembre y obligaciones al último corte</span></div></div>
+     <div id="pmBalBody"></div>
+    </section>
+   </div>
+   <section id="pmStock" class="pmPanel"></section>
+  </div>
+  <section id="pmBudgetCase" aria-label="Simulador">
+  <div class="pmFront">
+   <section class="pmSales pmPanel">
+    <div id="pmSalesRead"></div>
+   </section>
+   <section class="payGroup" aria-label="Salidas de caja de 2025 y 2026">
+    <div class="payIntro"><h2>Salidas de caja de 2025 y 2026</h2><span>Marca las partidas en orden. Cada línea suma la nueva partida a las anteriores.</span><button class="pmLink" id="pmEvery">Mostrar desglose</button></div>
+    <div id="pmOverview" role="group" aria-label="Líneas de gastos por concepto"></div>
+   </section>
+   <div class="pmHero">
+    <section class="pmPanel pmTrend">
+     <div class="pmPanelHead">
+      <div><h2 id="pmTrajectory">Trayectoria mensual</h2><span id="pmSub">Cierres en millones de MXN</span></div>
+      <div class="pmSwitch" role="group" aria-label="Vista de la trayectoria"><button id="monthly">Mensual</button><button id="weekly">Caja semanal</button><button id="pmBoth">Caja del PPTO</button></div>
+     </div>
+     <div id="pmLegend" class="pmLegend"></div>
+     <div class="pmChartScroll"><svg id="pmChart" viewBox="0 0 930 300" role="group" aria-labelledby="pmTrajectory"></svg></div>
+     <div id="pmStrip"></div><p class="pmExplanation" id="pmChartNote"></p>
+    </section>
+    <section id="pmBridge" class="pmPanel" aria-live="polite"></section>
+   </div>
+  </div>
+  </section>
+  <div class="pmCheckPage">
+   <section class="pmPanel pmPaymentArea" aria-label="Salidas de caja de 2025 y 2026">
+    <div id="pmSchedule"></div>
+   </section>
+   <section id="pmER" class="pmPanel"></section>
+  </div>
+  <div class="pmSecond">
+
+   <dialog id="dueTrial" aria-label="Simulación de vencidos"><div id="pmDue"></div><form method="dialog"><button class="pmBtn" type="submit">Cerrar</button></form></dialog>
+   <details id="pmNotes" class="pmDetails"><summary><span>Fuentes y criterios de cálculo</span><span class="pmMore">Ver método</span></summary>
+    <div class="pmExplain" id="pmMath"></div>
+   </details>
+   <footer class="pmTools"><span id="pmSaved"></span><div class="pmButtons"><button class="pmLink" id="pmDownload">Exportar datos</button><button class="pmLink" id="pmUpload">Importar datos</button><input type="file" id="pmFile" accept=".json" hidden><button class="pmLink" id="pmReset">Restablecer autopsia</button></div></footer>
+  </div>
+ </div>
+ <dialog id="pmEditor" aria-labelledby="pmDialogTitle">
+  <form id="pmForm" autocomplete="off"><header><h2 id="pmDialogTitle"></h2><button type="button" id="pmClose" aria-label="Cerrar sin guardar">×</button></header>
+   <div id="pmInputs"></div><div id="pmError" role="alert"></div>
+   <div class="pmButtons"><button type="button" class="pmBtn" id="pmCancel">Cancelar</button><button type="submit" class="pmBtn pmPrimary" id="pmApply">Aplicar</button></div>
+  </form>
+ </dialog>
+</div>
+
+<div id="future" hidden><div class="app">
     <main>
+      <div class="pmNavBack"><button class="pmBtn" id="goBack">← Autopsia 2025–2026</button><span id="pmCarryInfo"></span></div>
       <header class="topbar">
         <div>
           <p class="eyebrow"></p><h1 id="pageTitle">PPTO 2027</h1>
@@ -1487,7 +2660,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</script>
  <div id="stockRefRows"></div>
  <p class="salesCheck" id="otbNote"></p>
  <div class="explain">
- <p><b>Inv Real es la meta de cada cierre.</b> Enero $16.5 M, febrero $15.5 M, marzo a septiembre $14.5 M y octubre a diciembre $13.5 M. La columna final conserva los saldos de diciembre y los indicadores anuales.</p>
+ <p><b>Inv Real es la meta de cada cierre.</b> La serie azul usa el balance de 2026. El guion corresponde a un saldo pendiente. Enero $16.5 M, febrero $15.5 M, marzo a septiembre $14.5 M y octubre a diciembre $13.5 M. La columna final conserva los saldos de diciembre y los indicadores anuales.</p>
  <div id="actualInv" class="sourceWide"></div>
  <p>La proyección física limita la reducción al costo de lo vendido. El exceso solo se convierte en efectivo si se activa la salida extraordinaria. Las modificaciones del escenario conservan intacta la meta original.</p>
  </div>
@@ -1505,7 +2678,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</script>
  <h3>Capacidad de pago de 2027</h3><p id="annualState"></p>
  <div id="annualPlan" class="scrollBox"></div>
  <p>El aporte se modela como préstamo sin intereses. Los pagos se limitan al saldo pendiente y a la caja que puede utilizarse sin bajar de la reserva hasta 2029. Se pausan si hay un déficit previo sin resolver. El pago condicionado supone que antes se consiguió la cobertura indicada.</p>
- <p>En la base, los $31 M de proveedores forman parte de las cuentas por pagar totales de $32,636,793.88. La diferencia de $1,636,793.88 se presenta como otras cuentas por pagar y sigue por conciliar. El modelo asigna lo vencido primero a proveedores. El saldo de SAHEF ya está incluido. El último corte se usa como apertura provisional, con $9 M en clientes y $34 M de inventario.</p>
+ <p>El corte incluye $32,636,793.88 de proveedores. De los $11,243,072.66 vencidos, $4,600,000 corresponden a SAHEF. La apertura utiliza $9 M de clientes y $34 M de inventario. Los $19 M de deuda bancaria a largo plazo se atienden según el calendario de amortización del crédito.</p>
  <p>El arrastre base de −$24,225,101 se infiere del flujo acumulado y se puede editar. La apertura de 2027 incorpora la variación del cierre de caja de 2026 frente a su valor inicial. Las ventas se cobran a 90 días en el escenario base y a 80 días en el mejor caso. El modelo usa meses de 30 días y reparte el cobro de la cartera inicial durante ese plazo. Si se adelanta un cobro, se resta del mes en que habría vencido. Los importes negativos de adelanto reflejan esa reducción.</p>
  <p>Las compras nuevas se pagan a 90 días. Sin un calendario por factura, se reparte el saldo vigente inicial en tres pagos iguales de enero a marzo. Lo vencido se cubre aparte y se incluye una sola vez en el pago a proveedores.</p>
  <details class="inner"><summary>Flujo original de referencia · 2027</summary><div id="originalFlow" class="scrollBox"></div><p>Importes en MXN. Los espacios sin importe en enero corresponden a saldos no visibles en la captura. Diferencia de un peso entre los flujos redondeados y el acumulado anual.</p></details>
@@ -1667,6 +2840,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</script>
       </footer>
     </main>
   </div>
+  </div>
   <script id="snapshot" type="application/json">{}</script>
   <script>
     "use strict";
@@ -1697,8 +2871,8 @@ const ppFuente = {
   dif: [-10817328,-8315501,-6682117,-7461618,-3949733,-3013315,-3759146,-4354413,-3386230,-5105273,-3458600,-5696728],
   meses: [4.36,3.24,2.78,3.09,2.06,1.89,2.02,2.14,1.96,2.41,2.02,2.6],
   rotacion: [0.23,0.31,0.36,0.32,0.49,0.53,0.49,0.47,0.51,0.41,0.5,0.39],
-  // Cierre 2026 de $132 M. Ene–jun reales, jul–dic ajustados según su peso original.
-  vn26: [7184838,10802676,12328873,10450709,16669045,16507870,10967899,7818222,12600922,7150693,8607003,10911250],
+  // Ventas netas del ER 2026 con diciembre presupuestado.
+  vn26: [7184838,10802676,12328873,10450709,16669045,16507870,12163044,8670154,13974014,7929886,9544887,6000000],
   inv26: [16825122,18621231,25916003,30886021,37872927,36891009,39491812,24699832,22243935,21475991,17274593,18110659],
   diferencia: [325122,3121231,11416003,16386021,23372927,22391009,24991812,10199832,7743935,7975991,3774593,4610659],
   total: {"brutas":168000000,"vn":150000000,"costo":72000000,"bruto":78000000,"nominaTotal":28627668,"nomina":27127668,"comisiones":1500000,"fletes":9000000,"rentas":6288000,"otros":5880000,"gastosOp":49795668,"operativo":28204332,"financieros":7161128,"ebitda":21043204,"meses":2.55,"rotacion":5},
@@ -1727,7 +2901,7 @@ const M=1e6, months="Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic".split(" ")
 const sum=a=>a.reduce((x,y)=>x+y,0), mean=a=>sum(a)/a.length, clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)), cents=n=>Math.round(n*100)/100, positive=n=>Math.max(0,n), div=(x,y)=>y?x/y:0;
 const a12=f=>seq(12,f), slices=(a,start=0)=>a.slice(start,start+12), col=(list,key)=>list.map(r=>r[key]), tot=(list,key)=>sum(col(list,key));
 const original={
-  vn26:[7184838,10802676,12328873,10450709,16669045,16507870,10967899,7818222,12600922,7150693,8607003,10911250],
+  vn26:[7184838,10802676,12328873,10450709,16669045,16507870,12163044,8670154,13974014,7929886,9544887,6000000],
   hist:[16825122,18621231,25916003,30886021,37872927,36891009,39491812,24699832,22243935,21475991,17274593,18110659],
   inv:[16500000,15500000,14500000,14500000,14500000,14500000,14500000,14500000,14500000,13500000,13500000,13500000],
   vn:[7892600,9978471,10858171,9775531,14653149,15953730,14917853,14091094,15435792,11659343,13946389,10837877],
@@ -1749,7 +2923,7 @@ const original={
 };
 const O=original;
 const defaults=()=>({
-  open:O.open, floor:0, ar0:9*M, inv0:34*M, suppliers:31*M, otherAP:1636793.88, past:6643072.66,
+  open:O.open, floor:0, ar0:9*M, inv0:34*M, suppliers:32636793.88, otherAP:0, past:11243072.66,
   pastMonths:1, dso:90,dpo:90, inv:[...O.inv], invRate:100,
   sales:150*M, cost:48, comm:1, freight:6, rent:524000, other:490000, wages:[...O.wages], fin:[...O.fin], amort:[...O.amort], invest:M, tax:29.8, taxCredit:true,
   save:700000, savePeriod:"month", saveMode:"inside", saveStart:0, saveRate:100, severance:0, directors:"inside", dirPeriod:"month", dg:504000, dc:192000,
@@ -1941,7 +3115,7 @@ function immediate(s){
         order: 1,
         year: "2026",
         lockedActualMonths: 6,
-        label: "Cierre 2026",
+        label: "Autopsia 2026",
         short: "Cierre",
         subtitle: "VN e inventario 2026",
         verdict: "Cierre 2026",
@@ -2027,8 +3201,7 @@ function immediate(s){
       { key: "inversiones", label: "Inversiones diversas", pctOfSales: true, note: "equipo, mobiliario, instalaciones" },
       {key:"ebitdaPostInv",label:"Resultado tras inversión", cls:"major",pctOfSales:true},
       {key:"moldSales",label:"Venta de moldes",optional:true,projection:true},
-      {key:"moldNet",label:"Utilidad de moldes",optional:true,projection:true},
-      {key:"combined",label:"Venta con proyecto",projection:true,cls:"final"}
+      {key:"moldNet",label:"Utilidad de moldes",optional:true,projection:true}
     ];
     const cashRows = [
       { key: "dso", label: "DSO - días de cobro", days: true },
@@ -2052,14 +3225,8 @@ function immediate(s){
       {key:"otherPayments",label:"Pago de otras CxP",projection:true,optional:true},
       {key:"ap",label:"CxP totales",projection:true,last:true},
       {key:"nwc",label:"Capital neto",projection:true,cls:"major",last:true},
-      {key:"arrears",label:"Vencido",note:"Incluido en los pagos",projection:true,optional:true},
-      {key:"workingCapital",label:"Efecto de capital de trabajo"},
-      {key:"financial",label:"Gastos financieros",note:"Incluidos en la base",projection:true},
-      {key:"amort",label:"Amortización del crédito",projection:true},
       {key:"mold",label:"Flujo de moldes",projection:true,optional:true},
       {key:"loss",label:"Pérdida por salida",projection:true,optional:true},
-      { key: "capex", label: "CAPEX" },
-      { key: "inversiones", label: "Inversiones diversas" },
       {key:"fcf",label:"Flujo libre del mes",cls:"final"},
       {key:"raw",label:"Acumulado sin apoyo",projection:true,last:true},
       {key:"owners",label:"Aporte del dueño",projection:true},
@@ -2069,13 +3236,7 @@ function immediate(s){
       {key:"loan",label:"Saldo al dueño",last:true,projection:true},
       {key:"receiptsLessSuppliers",label:"Cobranza menos proveedores",note:"Antes de otros pagos",projection:true,cls:"comparisonLine"},
       {key:"beforeService",label:"Caja antes de deuda",note:"Sin capital ni financieros del año",last:true,projection:true,cls:"comparisonLine"},
-      { key:"fcfAccum",label:"Caja base al cierre",cls:"final" },
-      {key:"proposedPayment",label:"Pago renegociado",projection:true,note:"Incluye vencidos"},
-      {key:"proposedBalance",label:"Saldo renegociado",projection:true,last:true,note:"Proveedores al cierre"},
-      {key:"postponed",label:"Diferido neto",projection:true,last:true,note:"Saldo adicional vs. base"},
-      {key:"excluded",label:"Bancos excluidos",projection:true,last:true,note:"Acumulado desde 2027"},
-      {key:"proposedMove",label:"Flujo simulado",projection:true,note:"Antes de aportes"},
-      {key:"proposedCash",label:"Caja simulada",projection:true,last:true,cls:"proposalRow"}
+      { key:"fcfAccum",label:"Caja base al cierre",cls:"final" }
     ];
     const state = {
       activeId: "esc1",
@@ -2359,7 +3520,7 @@ function historical(){
   flow.fcf[i]=flow.ebitdaAdjusted[i]+flow.taxes[i]+flow.workingCapital[i];
   flow.fcfAccum[i]=flow.fcfAccum[i-1]+flow.fcf[i];
  }
- sc.subtitle="Base · $132 M";
+ sc.subtitle="Ventas ER · dic. PPTO";
  return sc;
 }
 function historyDrivers(){
@@ -2371,7 +3532,7 @@ function historyDrivers(){
 function linkedHistory(){
  const input=state.scenarioEdits.cierre2026,b=presets.cierre2026;
  const sc=enrichScenario(clone(b));
- if(!input)return sc;
+ sc.er.inv26=pp.inv26.map(asK);if(!input)return sc;
  const initial=historyDrivers();
  const origin=computeCustom(initial,b),changed=computeCustom(input,b);
  for(const section of ["er","flow"])for(const [key,series] of Object.entries(sc[section])){
@@ -2470,7 +3631,7 @@ function renderCarryRef(scenario){
  const y=+scenario.year;
  const adj=planNow.s.carryDelta||0,h=linkedHistory(),rows=planNow.rows,alt=motor.supplierProposal(planNow,proposalTerms);
  const amount=v=>v==null?"—":money(roundedMillions(v),2);
- const history={year:2026,sales:asPeso(sum(h.er.sales)),open:asPeso(h.flow.fcfAccum[0]-h.flow.fcf[0]),close:asPeso(h.flow.fcfAccum[11])};
+ const history={year:2026,sales:sum(pp.vn26),open:null,close:planNow.s.open};
  const list=[history];
  for(let i=0;i<3;i++){
   const start=i*12,end=start+11,prev=list[i],sales=motor.tot(rows.slice(start,end+1),"sales");
@@ -2483,10 +3644,7 @@ function renderCarryRef(scenario){
   const label=r.growth==null?"—":(r.growth>0?"+":"")+percent(r.growth);
   return '<tr'+(r.year===y?' aria-current="true"':'')+'><td>'+r.year+'</td><td>'+amount(r.sales)+'</td><td>'+label+'</td><td>'+amount(r.open)+'</td><td>'+amount(r.close)+'</td><td class="alt">'+amount(r.altOpen)+'</td><td class="alt">'+amount(r.altClose)+'</td></tr>';
  }).join("");
- const ref=asPeso(presets.cierre2026.flow.fcfAccum[11]);
- const bridge=Math.abs(adj)<.005?'Se mantiene el arrastre editable de <b>'+formatMM(planState.open)+'</b>. Si cambia el cierre de 2026 ('+formatMM(ref)+'), la diferencia ajustará el arrastre.':
-   'Al arrastre de '+formatMM(planState.open)+' se '+(adj<0?'restan ':'suman ')+formatMM(Math.abs(adj))+' por el cambio en el cierre de 2026 frente a '+formatMM(ref)+'. La apertura queda en <b>'+formatMM(planNow.s.open)+'</b>.';
- $("linkNote").innerHTML='<b>Apertura de 2027</b> &nbsp; '+bridge+' Desde 2028, cada escenario abre con su propio cierre anterior.';
+ $("linkNote").innerHTML='<b>Apertura de 2027</b> &nbsp; El saldo de referencia de 2026 es el arrastre editable de '+money(planNow.s.open,2)+'. Los cambios en las salidas de 2026 se transmiten a la apertura. Desde 2028 se utiliza el cierre del año anterior.';
  const changed=Math.abs(planNow.sales-sum(pp.vn))>.01;
  $("budgetDelta").hidden=!changed;
  $("budgetDelta").innerHTML='Ventas proyectadas para 2027 <b>'+formatMM(planNow.sales)+'</b>. Esta tabla conserva el PPTO de '+formatMM(sum(pp.vn))+'.';
@@ -2517,7 +3675,7 @@ function sourceTables(){
    const details=compact.includes(key)?"":" extended";
    const places=key==="dias"?1:key==="meses"||key==="rotacion"?2:0;
    const cells=ref.concat(total).map((x,i)=>{
-    const amount=amt(sign*x,places);
+    const amount=x==null?"—":amt(sign*x,places);
     if(isStock||!full)return amount;
     const pct=x*100/(i===12?pp.total.vn:pp.vn[i]);
     return amount+'<span class="pptoPct">'+(x<0?"−":"")+amt(Math.abs(pct),1)+'%</span>';
@@ -2526,7 +3684,7 @@ function sourceTables(){
   }
   const table=(head,data)=>`<table><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${data.map(([cols,c])=>`<tr class="${c}">${cols.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
   const keys=isStock?["inv26","meta","diferencia","dias"]:["brutas","descuentos","vn"];
-  const narrow=months.map((m,i)=>[[m,...keys.map(k=>k==="dias"?amt(baseNow.yr[i].dio,1):amt(pp[k][i]))],""]);
+  const narrow=months.map((m,i)=>[[m,...keys.map(k=>k==="dias"?amt(baseNow.yr[i].dio,1):pp[k][i]==null?"—":amt(pp[k][i]))],""]);
   if(!isStock)narrow.push([["Total",...keys.map(k=>amt(pp.total[k]))],"final"]);
   $(id).classList.toggle("expanded",full);
   $(id+"Rows").innerHTML=`<div class="sourceWide">${table(headings,rows)}</div><div class="sourcePhone ${isStock?"smStock":""}">${table(isStock?["Mes","Inv. 2026","Meta 2027","Diferencia","DIO"]:["Mes","Ventas brutas","Cargos y desc.","Ventas netas"],narrow)}</div>`;
@@ -3039,7 +4197,7 @@ function decorateProjection(svg,sc,focus,y,pad,step,width,height){
         tab.classList.toggle("active", tab.dataset.scenario === state.activeId);
       });
     }
-    function selectScenario(id) {
+    function selectScenario(id) { if(id==="cierre2026"&&window.goToAssessment){window.goToAssessment();return;}
       cancelScheduledRender();
       state.activeId = id;
       state.customDrivers = activeDrivers();
@@ -3060,7 +4218,7 @@ function decorateProjection(svg,sc,focus,y,pad,step,width,height){
       renderKpis(scenario, compare);
       renderChart(scenario);
       renderCarryRef(scenario);
-      renderCashAnalysis(scenario);
+      renderCashAnalysis(scenario);if(window.syncAssessment)window.syncAssessment();
       renderTable("erTable", erRows.filter(r=>scenario.year==="2026"?!r.projection:!r.history), scenario.er, scenario);
       renderTable("cashTable", cashRows.filter(r=>scenario.year==="2026"?!r.projection:!r.history), scenario.flow, scenario);
       renderStrategicNotes();
@@ -3390,6 +4548,7 @@ function decorateProjection(svg,sc,focus,y,pad,step,width,height){
       return `${row.label}${row.note ? `<span class="row-note">${row.note}</span>` : ""}`;
     }
     function renderCellValue(value, row, data, index, isTotal = false) {
+      if(row.key==="inv26"&&pp.inv26[isTotal?11:index]==null)return "—";
       if (!row.pctOfSales || row.days) return formatValue(value, row.days);
       const sales = data.sales || zero();
       const base = isTotal ? sum(sales) : sales[index] || 0;
@@ -3402,6 +4561,7 @@ function decorateProjection(svg,sc,focus,y,pad,step,width,height){
     }
     function totalForRow(row, values) {
       if (row.days) return avg(values);
+      if(row.key==="inv26")return pp.inv26[11]/1000;
       if (row.last || row.key === "fcfAccum") return values[values.length - 1] || 0;
       return sum(values);
     }
@@ -3648,5 +4808,1016 @@ function decorateProjection(svg,sc,focus,y,pad,step,width,height){
     if(embedded.ui)setStrategyDefaults(embedded.ui);
     renderAll(true);
   </script>
+<script>
+"use strict";
+(()=>{
+const cut=Object.freeze({"regularSuppliers":28036793.88,"regularLate":6643072.66,"sahef":4600000,"bankLong":19000000,"suppliers":32636793.88,"due":11243072.66,"current":21393721.22});
+"use strict";
+const source={"start":418215,"inc":[429246,4477291,936486,1707761,1710422,3238539,1460649,1875553,3062387,192228,3451698,1013360,1219279,1666493,11759467,7815620,13095316,12625186,17514836,14571314,20844562,18708287,16319448,14981403,15928825],"out":[2645331,4760232,5316861,4188209,4066468,3114819,4358700,1854113,1727611,1503532,655600,2143218,437831,653171,11186709,13778964,12146223,15493153,14360816,13020737,12288539,12771500,11186709,11062735,8850188],"close":[-1801349,-2084290,-6464665,-8945113,-11301159,-11177439,-14075490,-14054050,-12719274,-14030578,-11234480,-12364338,-11582890,-10569568,-9996809,-15960154,-15011061,-17879028,-14725008,-13174431,-4618407,1318380,6451119,10369788,17448425]};
+const bal={
+ inventory25:[16476683,19064089,26959294,30842201,31695577,24853090,28701213,18932439,19412126,21794074,21333893,25758722],
+ inventory26:[24987734,27167743,30326189,34776309,33865543,34973018,31952614,28624047,32079493,37172138,34350070,null],
+ vendors25:[14259996,16256785,24189356,28140234,29712853,27196347,33397772,33729337,34719590,32057603,30222136,26032283],
+ vendors26:[23516493,18964032,24308261,29502753,30199809,32559928,33142107,26943455,29156974,32935390,31223090,null],
+ clients25:[48719483,49096554,54843869,64942781,64640445,57049621,59409182,56948911,58590164,51497180,49959833,35407168],
+ clients26:[26756378,24515946,18516932,17959839,15507418,22830939,21331661,21445209,17295285,11625972,9072876,null]
+};
+const names=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const short=names.map(x=>x.slice(0,3));
+const M=1e6,sum=xs=>xs.reduce((acc,n)=>acc+n,0),range=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+const closing=source.close.at(-1),planOpening=-24225101;
+function sourceGroup(a,b,name,tag,abbr){
+ const opening=a?source.close[a-1]:source.start, inc=sum(source.inc.slice(a,b)),out=sum(source.out.slice(a,b)),end=source.close[b-1];
+ return {name,abbr,tag,opening,inc,out,end,delta:end-opening,residual:end-opening-inc+out};
+}
+const historic=[[0,4,10],[4,9,11],[9,14,0]];
+const weeks=historic.flatMap(([a,b,m])=>range(b-a,i=>sourceGroup(a+i,a+i+1,short[m]+' '+(m?'2025':'2026')+' · Sem. '+(i+1),'Real',short[m]+' '+(i+1))));
+const monthly=[...historic.map(([a,b,m])=>sourceGroup(a,b,names[m]+' '+(m?'2025':'2026'),'Real',short[m]+' '+(m?'25':'26'))),...range(11,i=>sourceGroup(14+i,15+i,names[i+1]+' 2026','PPTO',short[i+1]))];
+const driverDefs=[
+ ['slips','Remisiones',5784000,'undated','Salida adicional confirmada. Sustituye la estimación de $5 millones. Se mantiene separada de las ventas comparables.'],
+ ['commercial','Dirección Comercial',192000,'monthly','Cuota mensual adicional. Exclúyela de la diferencia de nómina.'],
+ ['dividends','Dividendos',200000,'undated','En 2025 se pagaron $1,404,000. Se considera adicional el desembolso de 2026. Si estaba en el simulador, exclúyelo.'],
+ ['payroll','Nómina adicional',1000000,'undated','Indica solo lo pagado por encima de la nómina prevista. Excluye los importes que se registran aparte.'],
+ ['leasing','Arrendamiento vehicular',carMonths(2026)[0],'monthly','Kia, Volvo y Tesla con IVA. Las tres mensualidades están activas durante 2026. Los seguros y anticipos se excluyen.'],
+ ['presidency','Gastos de Presidencia',1400000,'undated','Importe anual de 2026. Se distribuye de enero a septiembre y en diciembre. Evita duplicarlo en nómina.'],
+ ['tools','Moldes',4000000,'undated','Captura solo la inversión de 2026. El total de ambos años se calcula por separado. Si el pago ya estaba en el simulador, exclúyelo del ajuste.'],
+];
+const blank=()=>range(12,()=>null);
+const defaultMonths=(id,y)=>range(12,i=>y===2025|| (id==='slips'?i<10:i!==9&&i!==10));
+function paymentItem(id,amount,mode,y){
+ const allocate=mode==='undated'&&amount!=null;
+ return {amount,mode:allocate?'spread':mode,start:0,end:11,dir:-1,enabled:true,individual:blank(),months:defaultMonths(id,y)};
+}
+const priorDefs=[['tools','Moldes',4000000],['dividends','Dividendos',1404000],['leasing','Vehículos',null]];
+const initial=()=>({
+ modelRev:6,target:189*M,sales:er26.sales[12],prior:127*M,like:124*M,method:'none',margin:45,conversion:100,
+ actual:blank(),decAR:null,decAP:null,decInv:null,
+ actual25:blank(),
+ items25:Object.fromEntries(priorDefs.map(([id,label,amount])=>[id,id==='leasing'?{...paymentItem(id,null,'split',2025),individual:carMonths(2025)}:paymentItem(id,amount,'undated',2025)])),
+ items:Object.fromEntries(driverDefs.map(([id,label,amount,mode])=>[id,paymentItem(id,amount,mode,2026)]))
+});
+function impact(d){
+ const dated=range(12,()=>0),sign=d.dir,filled=d.mode==='split'?d.individual.some(x=>x!=null):d.amount!=null;
+ const effect=d.enabled&&filled?sign:0;
+ let undated=0;
+ if(d.mode==='split')d.individual.forEach((v,i)=>dated[i]=(v||0)*effect);
+ else if(d.mode==='spread'){
+  const slots=d.months.map((yes,i)=>yes?i:-1).filter(i=>i>=0);
+  if(!slots.length)throw Error('Selecciona al menos un mes para distribuir el importe.');
+  const cents=Math.round((d.amount||0)*100),each=Math.floor(cents/slots.length);
+  slots.forEach((month,k)=>dated[month]=effect*(each+(k<cents%slots.length?1:0))/100);
+ }
+ else if(d.mode==='undated')undated=(d.amount||0)*effect;
+ else if(d.mode==='once')dated[d.start]=(d.amount||0)*effect;
+ else if(d.mode==='monthly')for(let i=d.start;i<=d.end;i++)dated[i]=(d.amount||0)*effect;
+ return {dated,undated,total:sum(dated)+undated,filled};
+}
+function calc(s){
+ const receipts=sum(source.inc.slice(14)),gap=s.sales-s.target;
+ const salesEffect=s.method==='none'?0:s.method==='collections'?receipts*gap/s.target*s.conversion/100:gap*s.margin/100*s.conversion/100;
+ const impacts=Object.fromEntries(driverDefs.map(([id])=>[id,impact(s.items[id])]));
+ const adjustments=Object.values(impacts);
+ const known=sum(adjustments.map(k=>k.total)),unassigned=sum(adjustments.map(k=>k.undated));
+ const pending=driverDefs.filter(([id])=>!impacts[id].filled&&s.items[id].enabled).length;
+ let accumulated=0;
+ const rows=monthly.map((r,j)=>{
+  const i=j-2,ops=i<0?0:sum(adjustments.map(k=>k.dated[i])),sales=i<=0?0:salesEffect*r.inc/receipts;
+  const revisedOpening=r.opening+accumulated;
+  accumulated+=ops+sales;
+  return {...r,sales,ops,revisedOpening,revised:r.end+accumulated,observed:j<=2?r.end:s.actual[i]};
+ });
+ const after=closing+known,estimate=after+salesEffect,target=s.actual[11]??planOpening;
+ const low=rs=>rs.reduce((a,b)=>b.end<a.end?b:a);
+ return {receipts,gap,salesEffect,impacts,known,unassigned,pending,rows,after,estimate,target,originalGap:target-closing,
+  left:target-estimate,min:low(monthly.slice(2)),minModeled:low(rows.slice(2).map(r=>({...r,end:r.revised})))};
+}
+
+// Los once meses históricos se conservan sin ajustes. Diciembre es una estimación.
+const er26={
+ gross:[9003795,11727432,14815056,11597491,18184778,17337954,13570531,9889637,14983164,9305729,10722496],
+ discount:[1818958,924756,2486183,1146782,1515733,830085,1407487,1219483,1009151,1375843,1177609],
+ sales:[7184838,10802676,12328873,10450709,16669045,16507870,12163044,8670154,13974014,7929886,9544887],
+ cost:[3581963,4777322,5467751,4499737,8038185,6782195,5630824,4692124,6602246,3859867,4728630],
+ margin:[3602874,6025354,6861122,5950972,8630860,9725675,6532220,3978030,7371768,4070018,4816257],
+ payroll:[2608167,3059937,2499587,3126812,2776136,3006218,2433863,3473114,2826864,3242434,2603649],
+ oper:[674116,653704,689317,768074,775720,787003,840558,719688,700922,777982,723598],
+ marketing:[147901,160724,138381,141605,125591,95601,81548,82765,42066,42559,44006],
+ commercial:[368935,407917,633068,619562,617924,632453,646144,639169,716266,691266,635304],
+ admin:[800716,846113,627020,648480,643969,656223,643482,635100,543965,539602,514596],
+ freight:[584489,392725,1046835,1267625,1721145,1575298,1778288,932528,789427,519016,950918],
+ rent:[485958,487949,487949,487949,487949,487949,487949,487949,487949,495103,495103],
+ other:[446891,571720,743993,571927,779673,942307,842521,594648,816793,837052,949861],
+ fixed:[167680,256751,294207,249326,334734,443053,276237,224009,270973,268627,125658],
+ managed:[254045,230823,340702,212631,311308,324360,352002,209061,328968,365149,618229],
+ variable:[25166,84145,109084,109971,211458,174894,214281,161578,216853,203276,205974],
+ expenses:[4125505,4512331,4778365,5454314,5764903,6011772,5542621,5488240,4921033,5093605,4999531],
+ ebit:[-522630,1513023,2082757,496658,2865957,3713903,989599,-1510210,2450735,-1023586,-183275],
+ finance:[151538,242130,283777,-89756,50823,161953,128525,-58908,736928,820884,424121],
+ bottom:[-674168,1270892,1798980,586414,2815134,3551950,861073,-1451302,1713807,-1844470,-607395]
+};
+const dic26={sales:6000000,discount:1019302,payroll:2408355,oper:319500,marketing:188200,commercial:495466,admin:1213500,rent:472303,other:498882,fixed:326878,managed:122964,variable:49039,finance:145924};
+dic26.gross=dic26.sales+dic26.discount;
+dic26.cost=Math.round(dic26.sales*.50);
+dic26.freight=Math.round(dic26.sales*.07);
+dic26.margin=dic26.sales-dic26.cost;
+dic26.expenses=dic26.payroll+dic26.freight+dic26.rent+dic26.other;
+dic26.ebit=dic26.margin-dic26.expenses;
+dic26.bottom=dic26.ebit-dic26.finance;
+for(const [key,months] of Object.entries(er26)){
+ months.push(dic26[key]);
+ months.push(sum(months));
+}
+
+const el=id=>document.getElementById(id);
+const num=(n,d=0)=>Math.abs(n).toLocaleString("es-MX",{minimumFractionDigits:d,maximumFractionDigits:d});
+const cur=(n,d=0,pos=false)=>n==null?"—":(n<-.0001?"−":pos&&n>.0001?"+":"")+"$"+num(n,d);
+const exact=n=>cur(n,Math.abs(n-Math.round(n))>.00001?2:0);
+const mm=(n,plus=false)=>n==null?"—":cur(Math.abs(n)<.005?0:Math.round(n*100)/100/M,2,plus)+" M";
+const pc=n=>(n<0?"−":"")+num(n,Math.abs(n%1)<1e-7?0:2)+"%";
+const cell=n=>n==null?"—":cur(n,0);
+const fullMonth=t=>names[t]+" de 2026";
+const bridgeRow=(label,v,kind="")=>'<div class="pmLine '+kind+'"><span>'+label+'</span><strong title="'+exact(v)+'">'+mm(v,true)+'</strong></div>';
+const icon='<svg viewBox="0 0 24 24" aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M16 4l4 4M4 16l-1 5 5-1L21 7a2.8 2.8 0 0 0-4-4Z"/></svg>';
+const editBtn=(text,name,action)=>'<button class="pmEntry" data-pmedit="'+action+'" aria-label="Editar '+name+'">'+text+icon+'</button>';
+let data=initial(),result=calc(data),view='monthly',selected=12,previousScroll=0;
+const keyName='porta.recorrido.2025.2026.v2';
+function overview(){
+ const r=result,s=data;
+ blocks();
+ const erBase=er25.sales[12],actual=sum(er26.sales.slice(0,11));
+ el("pmSalesRead").innerHTML=salesCompare('Ventas netas del ER',erBase,actual,'2025 completo vs. ene–nov 2026 · '+mm(actual-erBase,true)+' ('+pc((actual/erBase-1)*100)+')')+
+  salesCompare('Ventas contra el presupuesto',s.target,actual,'PPTO anual vs. ene–nov 2026 · '+mm(actual-s.target,true)+' · '+pc(actual/s.target*100)+' del PPTO');
+}
+function latestBills(){
+ const pct=cut.due/cut.suppliers*100;
+ return '<div id="pmCut" class="pmAccount currentDebt"><div class="debtTotal"><span>Vencido con proveedores</span><b>'+cur(cut.due,2)+'</b></div>'+
+  '<div class="debtScale" aria-hidden="true"><i style="width:'+pct+'%"></i></div>'+
+  '<div class="debtCut"><div><span>Total por pagar</span><b>'+cur(cut.suppliers,2)+'</b></div><div><span>Por vencer · '+num(100-pct,1)+'%</span><b>'+cur(cut.current,2)+'</b></div></div>'+
+  '<p class="debtCaption">El '+num(pct,1)+'% ya venció. Incluye '+cur(cut.regularLate,2)+' de otros proveedores y '+cur(cut.sahef)+' de resina SAHEF.</p></div>';
+}
+function accounts(){
+ const ar=bal.clients26.slice(),ap=bal.vendors26.slice();
+ ar[11]=data.decAR;ap[11]=data.decAP;
+ const inv=bal.inventory26.slice();inv[11]=data.decInv;
+ stockReview(inv);
+ const end=ar[11]!=null&&ap[11]!=null&&inv[11]!=null?11:10;
+ const changeAR=ar[end]-bal.clients25[11],changeAP=ap[end]-bal.vendors25[11];
+ const changeInv=inv[end]-bal.inventory25[11],ct25=bal.clients25[11]+bal.inventory25[11]-bal.vendors25[11],ct26=ar[end]+inv[end]-ap[end];
+ const date=short[end]+' 26';
+ const cols=['Clientes', 'Proveedores'],line=(n,base,now)=>'<tr><td>'+n+'</td><td>'+mm(base)+'</td><td>'+mm(now)+'</td><td>'+mm(now-base,true)+'</td></tr>';
+ el("pmBalBody").innerHTML='<div class="pmWrap"><table><thead><tr><th>Cuenta</th><th>Dic 25</th><th>'+date+'</th><th>Variación</th></tr></thead><tbody>'+
+  line(cols[0],bal.clients25[11],ar[end])+line("Inventario",bal.inventory25[11],inv[end])+line(cols[1],bal.vendors25[11],ap[end])+'</tbody><tfoot>'+line('Capital de trabajo',ct25,ct26)+'</tfoot></table></div>'+
+  '<div class="pmAccount wcBlock"><h3>Efecto potencial en caja</h3><b>'+mm(changeAP-changeAR-changeInv,true)+'</b></div>'+
+  latestBills()+'<div class="pmAccount bankBlock"><h3>Deuda bancaria · saldo de largo plazo</h3><div class="pmBanks">'+[['Inicio 2025',7],['Cierre 2025',9.8],['Último corte',cut.bankLong/M]].map(([k,n])=>'<div><span>'+k+'</span><b>'+mm(n*M)+'</b></div>').join("")+'</div><p>El saldo bancario creció $9.20 M desde diciembre de 2025. El plan incluye las cuotas de capital e intereses según sus vencimientos.</p></div>';
+}
+function outlook(){
+ reconcilePlan();
+ const s=planNow.s;
+ el("pmCarryInfo").textContent='Apertura 2027 · '+exact(s.open)+'  |  Ventas 2026 con dic. PPTO · '+mm(er26.sales[12]);
+}
+function methods(){
+ const d=data,r=result;
+ el("pmMath").innerHTML='<p><b>Caja de origen.</b> Las primeras 14 semanas son reales, de noviembre de 2025 a enero de 2026. De febrero a diciembre de 2026 se toma el PPTO. Cada saldo final pasa íntegro a la apertura siguiente. Se conservan los cierres de las capturas y se detallan sus diferencias de cuadre en la fuente.</p>'+
+ '<p><b>Ventas y caja.</b> Los dos comparativos usan las ventas netas de enero a noviembre de 2026, frente al año completo de 2025 y al presupuesto anual de '+mm(d.target)+'. El estado de resultados incorpora además diciembre presupuestado. Las ventas y la cobranza pueden corresponder a meses distintos. La diferencia de ventas no se descuenta automáticamente de la caja.</p>'+
+ '<p><b>Partidas.</b> Dirección Comercial se calcula por doce meses en la configuración inicial, incluido un ajuste separado a enero. Los saldos originales no se alteran. La resina de SAHEF está pendiente. Se incluye en la deuda vencida y se excluye de las salidas históricas. En 2026 conviene conciliar cada concepto con los egresos originales para evitar duplicarlo. La inversión en moldes se registra por año. Los dividendos se calculan de forma independiente. Los importes anuales sin fecha de 2025 se distribuyen a doce meses. En 2026 se omiten octubre y noviembre para los totales anuales sin fecha. Las remisiones van de enero a octubre y las cuotas mensuales conservan sus periodos. Los centavos de ajuste se reparten en los primeros meses.</p>'+
+ '<p><b>Piezas e inventarios.</b> La fuente reporta una caída de 5.9%. Los totales redondeados de 8.9 y 8.4 millones implican 5.6%. Se usa la tasa reportada y se estiman los componentes con las cifras redondeadas, suponiendo que tienen el mismo alcance que las ventas sin remisiones. El efecto de volumen usa el ingreso medio de 2025. El resto corresponde al cambio de precio y mezcla. Ambos se muestran solo para explicar las ventas.</p>'+
+ '<p><b>Conciliación.</b> Los saldos de clientes, inventarios, proveedores y deuda bancaria no se suman al flujo directo, que ya considera CxP e intereses. Las variaciones de capital de trabajo son indicativas y deben conciliarse con pagos, cobros y ajustes contables. El único corte disponible de vencidos se muestra como referencia fija en naranja. La línea punteada resta el vencido actual a las salidas que se habrían evitado desde enero de 2026. Bajo cero muestra el faltante y sobre cero el excedente hipotético. La cobertura compara esas salidas con el vencido de hoy. El excedente se muestra solo en esta simulación. Las facturas vigentes siguen su calendario. La línea verde acumula los gastos de ambos años. Las líneas de las partidas marcadas se suman en el orden de selección. El último escalón coincide con el gasto total cuando se incluyen todas las partidas. Las tarjetas conservan los importes individuales. Para determinar la caja disponible al último corte se requieren los saldos de efectivo y las cuentas bancarias disponibles. La apertura de 2027 es un supuesto del plan. Los saldos reales capturados sirven para comparar y no reemplazan el simulador original.</p>';
+}
+function render(){
+ syncHistoryToPlan();overview();accounts();outlook();methods();renderChartPM();showDue();renderHistory();
+}
+function openPlan(jump=true){
+ previousScroll=window.scrollY;
+ el('pm').hidden=true;el('future').hidden=false;
+ if(jump&&state.activeId!=='esc1')selectScenario("esc1");
+ else renderAll(true);
+ outlook();window.scrollTo({top:0,behavior:"instant"});
+}
+function backToHistory(){
+ el('future').hidden=true;el('pm').hidden=false;
+ overview();renderChartPM();outlook();showDue();renderHistory();window.scrollTo({top:previousScroll,behavior:"instant"});
+}
+function init(){
+ try{
+  const saved=localStorage.getItem(keyName);
+  if(saved){data=restore(JSON.parse(saved));el('pmSaved').textContent='Datos restaurados de este navegador.'}
+  else el('pmSaved').textContent='Los cambios de la autopsia se guardan en este navegador.';
+ }catch{el('pmSaved').textContent='Usa Exportar datos para conservar tu captura.'}
+ el("goFuture").onclick=()=>openPlan();
+ el("goBack").onclick=backToHistory;
+ el("pmPrint").onclick=()=>window.print();
+ for(const id of ['monthly','weekly','pmBoth'])el(id).onclick=()=>{
+  view=id;selected=id==='monthly'?12:0;renderChartPM();
+ };
+ window.goToAssessment=()=>{backToHistory();window.scrollTo({top:0,behavior:"instant"})};
+ window.syncAssessment=outlook;
+ bindEditors();bindBlocks();bindHistory();render();
+ if(location.hash==='#plan-2027'||document.body.dataset.entry==='plan')openPlan();
+ window.matchMedia("screen and (max-width: 705px)").addEventListener("change",()=>renderChartPM());
+ new MutationObserver(()=>{if(!el('future').hidden)outlook()}).observe(el('carryRef'),{childList:true});
+}
+
+const tone={ink:'#15212F',blue:'#2E3A47',light:'#8296A9',orange:'#D98918'};
+function renderChartPM(){
+ if(view==='monthly'){renderPaymentTrend();return}
+ const r=result, stage=0,finalStage=0, weekly=view==='weekly', both=view==='pmBoth', sim=!weekly&&!both, rows=weekly?weeks:r.rows.slice(1);
+ const showCurve=sim&&r.rows.some(x=>Math.abs(x.end-x.revised)>.005);
+ const hasActual=sim&&data.actual.slice(1).some(v=>v!=null);
+ const s=rows.map(q=>q.end),other=rows.map(q=>sim?q.revised:q.opening),actual=sim?rows.map((q,i)=>i>1?q.observed:null):[];
+ const last=s.length-1,cut=weekly?last:1;
+ selected=Math.min(selected,last);
+ el('pmTrajectory').textContent=weekly?'Trayectoria semanal':both?'Caja del presupuesto original':'Trayectoria mensual';
+ el('pmSub').textContent=(weekly?'Noviembre 2025 a enero 2026':'Diciembre 2025 a diciembre 2026')+' · millones de MXN';
+ for(const id of ['monthly','weekly','pmBoth'])el(id).setAttribute('aria-pressed',String(id===view));
+ const legend=(cls,label)=>'<span><i class="'+cls+'"></i>'+label+'</span>';
+ el('pmLegend').innerHTML=legend('pmBlue',weekly?'Saldo final real':'Cierre original')+
+  (sim?(showCurve?legend('pmOrange','Simulación · bloque '+(stage+1)):''):legend('pmGrey','Saldo inicial'))+
+  (sim&&Math.abs(r.unassigned)>.005?legend('pmDot','Cierre con partidas sin fecha'):'')+(hasActual?legend('pmActual','Saldo real capturado'):'');
+ const low=Math.min(0,...s,...other,...actual,sim?r.estimate:0),high=Math.max(0,...s,...other,...actual,sim?r.estimate:0);
+ const space=(high-low)/5||1,step=10**Math.floor(Math.log10(space)),unit=step*[1,2,2.5,5,10].find(n=>n*step>=space);
+ const compact=window.matchMedia("screen and (max-width: 705px)").matches;
+ const W=compact?412:930,left=compact?44:65,right=compact?373:887,top=42,bottom=255,scale=(bottom-top)/((high-low)||1);
+ el("pmChart").setAttribute("viewBox","0 0 "+W+" 300");
+ const originalMin=s.indexOf(Math.min(...s)),secondMin=other.indexOf(Math.min(...other));
+ const dx=(right-left)/last,X=i=>left+i*dx,Y=v=>top+(high-v)*scale;
+ const area=(x,y,w,h,c,attrs='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" '+attrs+'/>';
+ const line=(x1,y1,x2,y2,stroke,width=1,props='')=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+stroke+'" stroke-width="'+width+'" '+props+'/>';
+ const label=(x,y,text,c=tone.blue,b=570,size=12,anchor='middle',attrs='')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+c+'" font-weight="'+b+'" font-size="'+size+'" '+attrs+'>'+text+'</text>';
+ const dot=(x,y,c,r=4,stroke='white',sw=1.6)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+sw+'"/>';
+ const path=(series,from,to,c,dash='',w=3)=>'<polyline points="'+series.slice(from,to+1).map((v,i)=>X(i+from)+','+Y(v)).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="'+dash+'"/>';
+ const val=v=>(v<0?'−':'')+num(v/M,2);
+ const halo='stroke="white" stroke-width="3.5" paint-order="stroke"';
+ let g='';
+ const bands=weekly?[[0,3,'NOV 2025'],[4,8,'DIC 2025'],[9,13,'ENE 2026']]:[[0,1,'REAL'],[2,last,compact?'PPTO · FEB A DIC 2026':'PPTO · FEBRERO A DICIEMBRE 2026']];
+ for(const [i,[a,b,title]] of bands.entries()){
+  const x=X(a)-dx*.45,x2=X(b)+dx*.45;
+  if(i%2===0)g+=area(x,3,x2-x,268,'#8296A9','opacity=".075" rx="5"');
+  g+=label((x+x2)/2,19,title,tone.blue,680,11);
+  if(i)g+=line(X(a)-dx*.5,2,X(a)-dx*.5,271,tone.light,1,'stroke-dasharray="3 4" opacity=".55"');
+ }
+ for(let n=Math.ceil(low/unit);n<=Math.floor(high/unit);n++){
+  const y=Y(n*unit);
+  g+=line(32,y,W-15,y,n?tone.light:tone.blue,n?1:1.35,n?'stroke-dasharray="3 4" opacity=".27"':'opacity=".65"');
+  g+=label(31,y+4,(n*unit/M).toLocaleString('es-MX',{maximumFractionDigits:2}),tone.blue,n?500:740,11,'end');
+ }
+ g+=line(X(selected),27,X(selected),271,tone.light,1.1,'id="pmCursor" stroke-dasharray="4 3" opacity=".8"');
+ if(!sim)g+=path(other,0,last,tone.light,'5 4',2.5);
+ g+=path(s,0,cut,tone.blue,'',3.25);
+ if(!weekly)g+=path(s,cut,last,tone.blue,'6 4',2.8);
+ if(showCurve)g+=path(other,cut,last,tone.orange,'',3.6);
+ rows.forEach((q,i)=>{
+  const x=X(i),y=Y(s[i]),yo=Y(other[i]),sep=Math.abs(y-yo),up=y<yo||sep<.1;
+  g+=dot(x,y,(!weekly&&i>cut)?'#fff':tone.blue,3.85,tone.blue,1.9);
+  if(!sim||showCurve&&i>=cut)g+=dot(x,yo,sim?tone.orange:tone.light,sim?4.75:3.8);
+  if(actual[i]!=null){
+   if(actual[i-1]!=null)g+=line(X(i-1),Y(actual[i-1]),x,Y(actual[i]),tone.ink,1.7);
+   g+=area(x-4,Y(actual[i])-4,8,8,tone.ink,'stroke="#fff"');
+  }
+  if(!compact||i===last||i===originalMin||i===0&&originalMin>1)g+=label(x,up?y-10:y+18,val(s[i]),tone.blue,sim?635:715,11.8,'middle',halo);
+  if(sim&&i>=cut+1&&sep>6&&(!compact||i===last||i===secondMin))g+=label(x,up?yo+18:yo-10,val(other[i]),tone.ink,765,11.8,'middle',halo);
+  if(!compact||weekly||i===0||i%2===0)g+=label(x,291,weekly?'S'+(i<4?i+1:i<9?i-3:i-8):compact?q.abbr.slice(0,3):q.abbr,tone.ink,680,12);
+ });
+ if(sim&&Math.abs(r.unassigned)>.005){
+  const y=Y(r.estimate),x=X(last),yo=Y(other[last]);
+  g+=line(x+18,yo,x+18,y,tone.orange,1.8,'stroke-dasharray="3 3"')+line(x+6,yo,x+18,yo,tone.orange,1.8);
+  g+=dot(x+18,y,'white',5.4,tone.orange,3);
+  if(Math.abs(y-yo)>37)g+=label(x+9,y+(y<yo?-9:17),val(r.estimate),tone.ink,800,12,'end',halo);
+ }
+ g+=rows.map((q,i)=>area(X(i)-dx*.5,24,dx,272,'transparent','data-pm-point="'+i+'" tabindex="0" role="button" aria-label="'+q.name+' · Saldo inicial '+cell(q.opening)+' · Saldo final '+cell(q.end)+'"')).join('');
+ const svg=el('pmChart');svg.innerHTML=g;
+ const pick=i=>{
+  selected=i;
+  const q=rows[i],cursor=el("pmCursor");
+  cursor.setAttribute("x1",X(i));cursor.setAttribute("x2",X(i));
+  const field=(a,v)=>'<div><span>'+a+'</span><b>'+exact(v)+'</b></div>';
+  el('pmStrip').innerHTML='<div><b>'+q.name+'</b><span>'+q.tag+' · MXN</span></div>'+field("Saldo inicial",q.opening)+field("Ingresos",q.inc)+field("Egresos",q.out)+field("Saldo final",q.end)+
+   (sim&&stage>0&&i>=cut?field('Reconstruido¹',q.revised):'');
+ };
+ svg.querySelectorAll('[data-pm-point]').forEach((node,i)=>{
+  for(const e of ['pointerenter','click','focus'])node.addEventListener(e,()=>pick(i));
+  node.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=i+(e.key==='ArrowLeft'?-1:1);svg.querySelector('[data-pm-point="'+n+'"]')?.focus()}};
+ });
+ pick(selected);
+ const note=sim&&!showCurve?'<b>Saldo mínimo del PPTO</b> '+mm(r.min.end)+' en '+r.min.name.toLowerCase()+'. '+(Math.abs(r.unassigned)>.005?'Los pagos sin fecha ('+mm(r.unassigned,true)+') se restan al cierre anual. El círculo naranja muestra el resultado.':'Selecciona el siguiente bloque para ver cómo cambia el cierre.'):sim?'<b>Mínimo del PPTO</b> '+mm(r.min.end)+' en '+r.min.name.toLowerCase()+'. <b>Con pagos distribuidos</b> '+mm(r.minModeled.end)+' en '+r.minModeled.name.toLowerCase()+'.<br>¹ '+(Math.abs(r.unassigned)>.005?'Los movimientos sin fecha ('+mm(r.unassigned,true)+') solo se incorporan al cierre anual.':'Los pagos prorrateados son estimaciones.')+(stage===finalStage&&data.method!=='none'?' El efecto de ventas sigue la proporción mensual de ingresos del PPTO.':''):
+  weekly?'Las 14 semanas reales se agrupan por mes. El cierre de enero de '+exact(weeks.at(-1).end)+' pasa a la apertura de febrero.':'El saldo inicial de cada mes corresponde al cierre del anterior.';
+ el("pmChartNote").innerHTML=note;
+}
+
+// Solo existe un corte de vencidos. Se compara con las salidas de 2026 mes a mes.
+function paymentSeries(){
+ const rows=range(13,i=>({name:i===0?'Diciembre 2025':names[i-1]+' 2026',abbr:i===0?'Dic 25':i===12?'Dic 26':short[i-1]}));
+ const vals={adjusted:rows.map(()=>-cut.due)};
+ const a=getHistory(),keys=enabledKeys();
+ for(const id of keys){
+  const initial=(a.old.rows.find(r=>r.id===id)?.total||0),impact=result.impacts[id];
+  vals[id]=[clean(initial),...queueTotal(impact.dated).map((v,i)=>clean(initial+v+(i===11?impact.undated:0)))];
+ }
+ // Sumar las curvas ya acumuladas, en centavos. Los cierres de caja nunca entran en la suma.
+ // El total incluye todas las salidas aunque se oculten sus líneas.
+ vals.paid=range(13,i=>sum(keys.map(id=>Math.round(vals[id][i]*100)))/100);
+ // Solo el ahorro teórico de 2026 compensa el vencido. La diferencia puede ser positiva.
+ const cents=v=>Math.round(v*100),due=cents(cut.due);
+ vals.spent=vals.paid.map(v=>(cents(v)-cents(vals.paid[0]))/100);
+ vals.base=vals.spent.map(v=>(-cents(v)-due)/100);
+ vals.coverage=vals.spent.map(v=>-cents(v)*100/due);
+ return {rows,vals,keys};
+}
+function renderPaymentTrend(){
+ const {rows,vals,keys}=paymentSeries(),svg=el('pmChart');
+ const primary=['base','adjusted','paid'];
+ // El Set conserva el orden de selección. Esta copia solo se usa al dibujar.
+ const picks=[...drawn].filter(k=>keys.includes(k));
+ const visibleSeries={...vals},cumulative=rows.map(()=>0);
+ for(const k of picks){
+  visibleSeries[k]=vals[k].map((v,i)=>(cumulative[i]+=Math.round(v*100))/100);
+ }
+ const active=[...picks,...primary.filter(id=>drawn.has(id))];
+ const combined=picks.length===keys.length&&drawn.has('paid');
+ const stepName=(k,j)=>String(j+1)+(j?' + ':' · ')+lineNames[k];
+ const spoken=(id,i)=>picks.includes(id)?'Acumulado de '+picks.slice(0,picks.indexOf(id)+1).map(k=>lineNames[k]).join(', ')+' '+exact(visibleSeries[id][i]):lineNames[id]+' '+exact(vals[id][i]);
+ const compare=drawn.has('base')&&drawn.has('adjusted');
+ const simple=active.every(k=>['paid','base','adjusted'].includes(k));
+ const lines=active.map(id=>({id,ys:visibleSeries[id],c:lineColors[id]}));
+ const small=window.matchMedia('screen and (max-width: 705px)').matches;
+ const W=small?425:960,H=small?355:346,L=small?39:59,R=small?322:(simple?796:780),T=33,B=H-32,dx=(R-L)/12;
+ const X=i=>L+i*dx;
+ const visible=lines.flatMap(l=>l.ys).filter(n=>n!=null);
+ const low=Math.min(0,...visible),high=Math.max(0,...visible);
+ const space=(high-low||M)/6,power=10**Math.floor(Math.log10(space)),step=power*[1,2,2.5,5,10].find(v=>v*power>=space);
+ const min=Math.floor(low/step)*step,max=Math.ceil(high/step)*step||(!min?M:0);
+ const Y=n=>T+(max-n)/(max-min)*(B-T);
+ const fmt=n=>(n<-.005?'−':n>.005?'+':'')+num(n/M,2);
+ const txt=(x,y,t,c='#2E3A47',sz=12,wt=600,align='middle',extra='')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-weight="'+wt+'" font-size="'+sz+'" text-anchor="'+align+'" '+extra+'>'+t+'</text>';
+ const line=(x1,y1,x2,y2,c,w=1,opt='')=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'" '+opt+'/>';
+ const halo='stroke="white" paint-order="stroke" stroke-width="3.5"';
+ el('pmTrajectory').textContent=picks.length?'Trayectoria mensual · gastos acumulados':'Trayectoria mensual · cobertura del vencido';
+ el('pmSub').textContent=picks.length?'Cada línea añade un gasto al acumulado de 2025–26 · millones de MXN':'Simulación sin las salidas identificadas en 2026 · millones de MXN';
+ for(const id of ['monthly','weekly','pmBoth'])el(id).setAttribute('aria-pressed',String(id==='monthly'));
+ const toggle=id=>'<label class="pmToggle '+(drawn.has(id)?'lineOn':'')+'" '+ink(id)+'>'+lineCheck(id)+'<i></i>'+(id==='base'&&picks.length?'Simulación sin los gastos de 2026':lineNames[id])+'</label>';
+ el('pmLegend').innerHTML=['adjusted','base','paid'].map(toggle).join('')+(compare&&simple?'<span class="pmAreaKey">Cobertura</span>':'');
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ const split=X(11.5);
+ let g='<rect x="'+split+'" y="3" width="'+(W-split-1)+'" height="'+(B+6)+'" fill="#8296A9" opacity=".075" rx="5"/>';
+ g+=txt((L+X(11))/2,17,picks.length?(small?'GASTOS POR ETAPA':'GASTOS ACUMULADOS EN ORDEN DE SELECCIÓN'):(small?'ESCENARIO MENSUAL':'ESCENARIO MENSUAL · DICIEMBRE 2025 A DICIEMBRE 2026'),'#2E3A47',small?9:11,720)+txt((split+W)/2,17,'DIC 2026','#2E3A47',small?9.4:11,720);
+ if(compare){
+  const band=vals.base.map((v,i)=>X(i)+','+Y(v)).concat(vals.adjusted.map((v,i)=>X(i)+','+Y(v)).reverse());
+  const y0=Y(0);
+  g+='<defs><linearGradient id="pmBand" gradientUnits="userSpaceOnUse" x1="0" y1="'+T+'" x2="0" y2="'+B+'"><stop offset="'+((y0-T)/(B-T))+'" stop-color="#14765F" stop-opacity=".18"/><stop offset="'+((y0-T)/(B-T))+'" stop-color="#D98918" stop-opacity=".15"/></linearGradient></defs>';
+  g+='<polygon id="pmImpact" points="'+band.join(' ')+'" fill="url(#pmBand)" opacity="'+(simple?1:.34)+'"/>';
+ }
+ // Cada franja representa solo el importe de la partida que se incorpora.
+ picks.forEach((k,j)=>{
+  const before=j?visibleSeries[picks[j-1]]:rows.map(()=>0);
+  const area=visibleSeries[k].map((v,i)=>X(i)+','+Y(v)).concat(before.map((v,i)=>X(i)+','+Y(v)).reverse());
+  g+='<polygon data-layer="'+k+'" points="'+area.join(' ')+'" fill="'+lineColors[k]+'" fill-opacity=".105"/>';
+ });
+ g+=line(split,4,split,B+6,'#8296A9',1,'stroke-dasharray="3 4" opacity=".6"');
+ for(let n=Math.round(min/step);n<=Math.round(max/step);n++){
+  const y=Y(n*step);
+  g+=line(L-6,y,R+3,y,n?'#8296A9':'#2E3A47',n?1:1.3,'opacity="'+(n?.29:.55)+'" '+(n?'stroke-dasharray="3 4"':''));
+  g+=txt(L-(small?10:26),y+4,(n*step/M).toLocaleString('es-MX',{maximumFractionDigits:4}),'#2E3A47',small?10:11,600,'end');
+ }
+ rows.forEach((q,i)=>{
+  if(!small||i%2===0)g+=txt(X(i),H-7,q.abbr,'#2E3A47',small?10.7:12.5,650);
+ });
+ g+=line(L,T-6,L,B+7,'#8296A9',1.2,'id="pmCursor" stroke-dasharray="3 4"');
+ const ends=[];
+ for(const {ys,c,id} of lines){
+  const major=primary.includes(id),w=id==='adjusted'?(simple?4:2.6):major?3:2.1;
+  const j=picks.indexOf(id),merged=combined&&id===picks.at(-1);
+  const points=ys.map((v,i)=>v==null?'':(i===0||ys[i-1]==null?'M':'L')+X(i)+' '+Y(v)).join(' ');
+  g+='<g data-series="'+id+'" data-step="'+(j+1)+'"'+(merged?' visibility="hidden"':'')+'><path d="'+points+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round" '+(id==='base'?'stroke-dasharray="7 5"':'')+'/>';
+  ys.forEach((v,i)=>{
+   if(v==null)return;
+   const radius=id==='adjusted'&&i!==12?0:major?(simple?4:3.55):2.75;
+   g+='<circle data-month="'+i+'" data-cents="'+Math.round(v*100)+'" cx="'+X(i)+'" cy="'+Y(v)+'" r="'+radius+'" fill="'+c+'" stroke="white" stroke-width="1.25"/>';
+  });
+  g+='</g>';
+  if(ys[12]!=null&&!merged)ends.push({id,c,y:Y(ys[12]),n:ys[12]});
+ }
+ const nudge=small?23:20;
+ ends.sort((a,b)=>a.y-b.y);
+ ends.forEach((o,i)=>o.placed=Math.max(o.y,i?ends[i-1].placed+nudge:T-3));
+ for(let i=ends.length-1;i>=0;i--)ends[i].placed=Math.min(ends[i].placed,i===ends.length-1?B-(combined?16:3):ends[i+1].placed-nudge);
+ const smallNames={base:'Simulación',adjusted:'Vencido hoy',paid:'Gasto 25–26',commercial:'Dir. Com.',payroll:'Nómina'};
+ for(const o of ends){
+   const v=fmt(o.n),c=o.id==='adjusted'?'#995809':o.c;
+   const isTotal=combined&&o.id==='paid',key=isTotal?picks.at(-1):o.id;
+   const j=picks.indexOf(key),name=(j<0?'':(j+1)+(j?' + ':' · '))+(smallNames[key]||lineNames[key]);
+   if(isTotal)g+=txt(R+23,o.placed+(small?19:16),'= Gasto total','#116451',small?9:10.8,750,'start');
+   g+='<path fill="none" stroke="'+c+'" stroke-width="1.35" d="M'+(R+4)+' '+o.y+' L'+(R+15)+' '+o.placed+'h5"/>';
+   if(small){
+    g+=txt(R+23,o.placed-2,name,'#2E3A47',j<0?9.1:8.9,635,'start')+txt(R+23,o.placed+9,v,c,11.6,760,'start');
+   }else{
+    g+=txt(R+24,o.placed+4,name,'#2E3A47',j<0?11.3:10.7,635,'start')+txt(W-6,o.placed+4,v,c,12.3,780,'end');
+   }
+ }
+ // Etiquetar solo los hitos. El detalle exacto se consulta en cada mes.
+ const coveredIndex=vals.base.findIndex(n=>n>=0);
+ if(simple){
+  const mark=(id,i,label,delta,color,size=12)=>{
+   const x=X(i)+(small&&i===0?13:0),y=Y(vals[id][i]);
+   g+=txt(x,y+delta,label,color,small?10.6:size,740,'middle',halo);
+  };
+  if(drawn.has('paid')&&(!drawn.has('base')||Math.abs(Y(vals.base[0])-Y(vals.paid[0]))>25)){
+   mark('paid',0,fmt(vals.paid[0]),Y(vals.paid[0])>T+16?-11:18,lineColors.paid);
+  }
+  if(drawn.has('base')||drawn.has('adjusted'))mark('base',0,fmt(vals.base[0]),Y(vals.base[0])<B-18?19:-11,'#2E3A47');
+  if(drawn.has('base')&&coveredIndex>0&&coveredIndex<12){
+   g+='<circle cx="'+X(coveredIndex)+'" cy="'+Y(vals.base[coveredIndex])+'" r="6.4" fill="none" stroke="#2E3A47" stroke-width="1.6"/>';
+   mark('base',coveredIndex,short[coveredIndex-1]+' · '+fmt(vals.base[coveredIndex]),23,'#2E3A47',12);
+  }
+  if(compare){
+   const top=Y(vals.base[12]),bot=Y(vals.adjusted[12]),mid=top+(bot-top)*.5,x=R+12;
+   if(bot-top>90&&(!drawn.has('paid')||Math.abs(Y(vals.paid[12])-mid)>29)){
+    g+=line(x,top+7,x,bot-7,'#AD630B',1.6)+line(x-4,top+7,x+4,top+7,'#AD630B',1.6)+line(x-4,bot-7,x+4,bot-7,'#AD630B',1.6);
+    g+=txt(x+10,mid-4,small?'Cobertura':'Cobertura posible','#86500A',small?9.6:11.5,670,'start');
+    g+=txt(x+10,mid+13,num(vals.coverage[12],2)+'%','#86500A',small?12:15,780,'start');
+   }
+  }
+ }
+ if(!lines.length)g+=txt((L+R)/2,(T+B)/2,'Marca una línea para mostrarla.','#2E3A47',small?12:16,670);
+ g+=rows.map((q,i)=>'<rect data-pm-point="'+i+'" x="'+(X(i)-dx*.49)+'" y="21" width="'+dx+'" height="'+(B-10)+'" fill="transparent" tabindex="0" role="button" aria-label="'+q.name+' · '+active.map(id=>spoken(id,i)).join(' · ')+'"/>').join('');
+ svg.innerHTML=g;
+ const pick=i=>{
+  selected=i;
+  const q=rows[i],cursor=el('pmCursor');cursor.setAttribute('x1',X(i));cursor.setAttribute('x2',X(i));
+  const field=(a,v,kind='')=>'<div class="'+kind+'"><span>'+a+'</span><b>'+(v>0?'+':'')+exact(v)+'</b></div>';
+  const delta=vals.base[i],label=delta>0?'Excedente simulado':delta<0?'Faltante simulado':'Vencido cubierto';
+  const extra=picks.map((k,j)=>'<span data-picked="'+k+'" '+ink(combined&&j===picks.length-1?'paid':k)+' title="'+spoken(k,i)+'"><i></i>'+stepName(k,j)+' <b>'+exact(visibleSeries[k][i])+'</b></span>').join('');
+  el('pmStrip').innerHTML='<div><b>'+q.name+'</b><span>Escenario · MXN</span></div>'+
+   field('Vencido hoy',vals.adjusted[i],'pmAdjustedCell')+field('Salidas 2026',vals.spent[i])+
+   '<div class="pmImpactCell"><span>Cobertura posible</span><b>'+num(vals.coverage[i],2)+'%</b></div>'+
+   field(label,delta,'pmDueCell'+(delta>0?' pmSurplus':''))+field('Gasto 25–26',vals.paid[i],'pmSpentCell')+
+   (extra?'<div class="pmPicked">'+extra+'</div>':'');
+ };
+ svg.querySelectorAll('[data-pm-point]').forEach((node,i)=>{
+  for(const type of ['pointerenter','click','focus'])node.addEventListener(type,()=>pick(i));
+  node.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();svg.querySelector('[data-pm-point="'+(i+(e.key==='ArrowLeft'?-1:1))+'"]')?.focus()}};
+ });
+ pick(Math.min(12,selected));
+ const final=vals.base[12];
+ const explanation=coveredIndex>0?'Si se hubieran evitado estas salidas, se habría cubierto el vencido en '+names[coveredIndex-1].toLowerCase()+(final>0?' y en diciembre sobrarían <b>'+mm(final)+'</b>.':'.'):'Incluso sin estas salidas de 2026, faltarían '+mm(-final)+' para cubrir lo vencido.';
+ el('pmChartNote').innerHTML='<b>Hoy siguen vencidos '+mm(cut.due)+'.</b> '+(drawn.has('base')?explanation:'Las facturas por vencer siguen su calendario.');
+}
+
+function restore(raw){
+ const ref=initial(),bad=()=>{throw Error('Selecciona un archivo de datos exportado desde esta autopsia.')};
+ function val(x,nullable=false,min=-1e11,max=1e11){
+   if(nullable&&x===null)return x;
+   if(typeof x!=='number'||!Number.isFinite(x)||x<min||x>max)bad();return x;
+ }
+ function list(a,min){if(!Array.isArray(a)||a.length!==12)bad();return a.map(x=>val(x,true,min))}
+ if(!raw||!raw.items||!['margin','collections','none'].includes(raw.method))bad();
+ for(const k of ['target','prior','sales','like'])ref[k]=val(raw[k],false,['target','prior'].includes(k)?.01:0);
+ if((raw.modelRev??0)<4&&Math.abs(ref.sales-138326218)<=1)ref.sales=er26.sales[12];
+ for(const k of ['margin','conversion'])ref[k]=val(raw[k],false,0,100);
+ ref.method=raw.method;ref.actual=list(raw.actual,-1e11);ref.actual[0]=null;
+ for(const k of ['decAR','decAP'])ref[k]=val(raw[k],true,0);
+ ref.decInv=val(raw.decInv??null,true,0);
+ if(raw.actual25)ref.actual25=list(raw.actual25,-1e11);
+ for(const [store,defs] of [['items',driverDefs],['items25',priorDefs]])for(const [id] of defs){
+  if(store==='items25'&&!raw.items25)continue;
+  if(store==='items'&&id==='payroll'&&(raw.modelRev??0)<5&&raw.items.payroll?.amount==null&&raw.items.payroll?.mode!=='split')continue;
+  if(store==='items'&&id==='presidency'&&raw.modelRev==null)continue;
+  const x=raw[store][id];if(!x||!['spread','split','undated','once','monthly'].includes(x.mode)||![-1,1].includes(x.dir)||typeof x.enabled!=='boolean')bad();
+  if(!Number.isInteger(x.start)||!Number.isInteger(x.end))bad();
+  const months=x.months??ref[store][id].months;
+  if(!Array.isArray(months)||months.length!==12||months.some(v=>typeof v!=='boolean')||x.mode==='spread'&&!months.some(Boolean))bad();
+  ref[store][id]={amount:val(x.amount,true,0),mode:x.mode,start:val(x.start,false,0,11),end:val(x.end,false,x.start,11),dir:x.dir,enabled:x.enabled,individual:list(x.individual,0),months:months.slice()};
+ }
+ return ref;
+}
+function persist(){
+ try{localStorage.setItem(keyName,JSON.stringify(data));el("pmSaved").textContent="Cambios de la autopsia guardados en este navegador."}
+ catch{el("pmSaved").textContent="Usa Exportar datos para conservar tus cambios."}
+}
+function field(id,label,value,help=""){
+ const shown=value==null?'':Number(value.toFixed(2)).toLocaleString('es-MX',{maximumFractionDigits:2});
+ return '<label><span>'+label+'</span><input type="text" inputmode="decimal" placeholder="Por confirmar" id="pmF_'+id+'" value="'+shown+'">'+(help?'<small>'+help+'</small>':'')+'</label>';
+}
+function readNum(id,optional=false,min=0,max=1e11){
+ const f=el("pmF_"+id);
+ let raw=f.value.trim().replace(/−/g,'-').replace(/[\s$%]/g,'');
+ if(!raw&&optional)return null;
+ if(/^-?\d{1,3}(,\d{3})+(\.\d{1,2})?$/.test(raw))raw=raw.replaceAll(',','');
+ else if(/^-?\d+,\d{1,2}$/.test(raw))raw=raw.replace(',','.');
+ const n=Number(raw);
+ if(!/^-?(?:\d+(?:\.\d{0,2})?|\.\d{1,2})$/.test(raw)||!Number.isFinite(n)||n<min||n>max){
+  f.focus();throw Error((max===100?'Indica un porcentaje entre 0 y 100.':min===.01?'Indica un importe mayor que cero.':min<0?'Escribe un saldo en pesos con hasta dos decimales.':'Indica un importe positivo o cero, en pesos y con hasta dos decimales.'))
+ }
+ return n;
+}
+function menu(id,label,entries,current){
+ return '<label><span>'+label+'</span><select id="pmF_'+id+'">'+entries.map(([k,v])=>'<option value="'+k+'" '+(String(k)===String(current)?'selected':'')+'>'+v+'</option>').join('')+'</select></label>';
+}
+const choices=names.map((n,i)=>[i,n]);
+const grid=(html,cls='')=>'<div class="pmFields '+cls+'">'+html+'</div>';
+function dialog(title,body,commit,primary="Aplicar"){
+ const modal=el("pmEditor"),form=el('pmForm');
+ el('pmDialogTitle').textContent=title;el("pmError").textContent='';
+ el('pmApply').textContent=primary;el("pmInputs").innerHTML=body;
+ form.onsubmit=e=>{
+  e.preventDefault();
+  try{
+   const next=commit();
+   if(next){data=restore(next);persist();render()}
+   modal.close()
+  }catch(err){el("pmError").textContent=err.message}
+ };
+ modal.showModal();
+ const f=modal.querySelector("input:not([disabled])");if(f){f.focus();f.select()}else el('pmApply').focus();
+}
+function editItem(id,year=2026){
+ const store=year===2025?'items25':'items',q=data[store][id];
+ const [_,name,base,mode,note]=(year===2025?priorDefs:driverDefs).find(x=>x[0]===id);
+ const hint=year===2025?'Este importe se muestra como referencia de 2025. No se vuelve a descontar de los saldos históricos.':note;
+ const body='<p>'+hint+'</p>'+grid(menu('mode','Distribución',[['spread','Prorratear importe anual'],['undated','Anual sin fecha'],['once','Pago único'],['monthly','Mensual'],['split','Importes por mes']],q.mode)+
+  menu('effect','Tratamiento',[[-1,'Salida adicional'],[1,'Entrada o ahorro'],[0,'Ya incluido · excluir']],q.enabled?q.dir:0))+
+  '<div id="pmAmount">'+field('amount','Importe en pesos',q.amount,'Deja el campo vacío si está pendiente.')+'</div>'+
+  '<div id="pmMonthsActive"><p>Marca los meses entre los que se repartirá el total.</p><div class="schedulePick">'+short.map((x,i)=>'<label><input type="checkbox" id="pmUse'+i+'" '+(q.months[i]?'checked':'')+'><span>'+x+'</span></label>').join('')+'</div></div>'+
+  '<div id="pmWhen">'+grid(menu('start','Desde',choices,q.start)+menu('end','Hasta',choices,q.end))+'</div>'+
+  '<div id="pmSplit">'+grid(names.map((x,i)=>field('amount'+i,x,q.individual[i])).join(""),"pmMonths")+'</div>'+
+  '<div class="pmExample" id="pmPreview"></div>';
+ const read=()=>{
+  const m=el('pmF_mode').value,sign=+el('pmF_effect').value;
+  const start=+el('pmF_start').value,end=m==="monthly"?+el('pmF_end').value:Math.max(start,q.end);
+  if(m==="monthly"&&start>end)throw Error("El último mes debe ser igual o posterior al primero.");
+  const months=range(12,i=>el('pmUse'+i).checked);
+  if(m==='spread'&&!months.some(Boolean))throw Error('Marca al menos un mes para repartir el total.');
+  return {...q,months,mode:m,start,end,dir:sign||q.dir,enabled:sign!==0,amount:m==='split'?q.amount:readNum('amount',true),
+    individual:m==='split'?range(12,i=>readNum('amount'+i,true)):q.individual};
+ };
+ dialog(name+' · '+year,body,()=>({...data,[store]:{...data[store],[id]:read()}}));
+ const sync=()=>{
+  const m=el('pmF_mode').value;
+  el('pmAmount').hidden=m==='split';el('pmSplit').hidden=m!=='split';el('pmWhen').hidden=!['once','monthly'].includes(m);
+  el('pmF_end').parentElement.hidden=m!=='monthly';
+  el('pmMonthsActive').hidden=m!=='spread';
+  el('pmF_start').previousElementSibling.textContent=m==='once'?'Mes de '+year:'Desde';
+  el('pmF_amount').previousElementSibling.textContent=m==='monthly'?'Cuota mensual · MXN':m==='spread'?'Total anual · MXN':'Importe · MXN';
+  try{
+   const v=read(),k=impact(v),n=v.months.filter(Boolean).length;el("pmPreview").textContent='Efecto neto en '+year+'  ·  '+(k.filled?cur(k.total,2,true):'Pendiente')+(m==='spread'&&k.filled?'  ·  '+n+' meses de '+cur(Math.abs(k.total/n),2)+' en promedio':'');
+  }catch(err){el('pmPreview').textContent=err.message}
+ };
+ el('pmInputs').oninput=sync;sync();
+}
+function salesDialog(){
+ const s=data;
+ dialog('Ventas y efecto en caja','<p>Pesos mexicanos. Mantén por separado la comparación anual sin remisiones y la diferencia contra el presupuesto.</p>'+
+ grid(field('target','Ventas PPTO 2026',s.target)+field('sales','Ventas 2026 vs. PPTO',s.sales)+field('prior','2025 sin remisiones',s.prior)+field('like','2026 sin remisiones',s.like))+
+ menu('method','Método para estimar el impacto',[['margin','Margen de contribución'],['collections','Cobros proporcionales con egresos fijos'],['none','Solo movimientos capturados']],s.method)+
+ grid(field('margin','Margen de contribución · %',s.margin)+field('conversion','Efecto realizado en caja · %',s.conversion))+
+ '<p id="pmMethodHelp"></p>',()=>{
+  const out={...s,method:el('pmF_method').value};
+  for(const k of ['target','sales','prior','like'])out[k]=readNum(k,false,['prior','target'].includes(k)?.01:0);
+  for(const k of ['margin','conversion'])if(!el('pmF_'+k).disabled)out[k]=readNum(k,false,0,100);
+  return out;
+ });
+ function method(){
+  const m=el('pmF_method').value;
+  el('pmF_margin').disabled=m!=='margin';el('pmF_conversion').disabled=m==='none';
+  el('pmMethodHelp').textContent=m==='margin'?'Referencia del PPTO 2027. De cada peso de venta se descuentan 48% de costo, 6% de fletes y 1% de comisiones. El 45% restante es una aproximación. Ajusta el porcentaje realizado según la cobranza.':m==='none'?'El cálculo excluye el efecto estimado de las ventas.':'Se aplica la variación porcentual de ventas a los ingresos de febrero a diciembre. Los egresos permanecen constantes. Usa este caso como sensibilidad.';
+ }
+ el('pmF_method').onchange=method;method();
+}
+function editCash(){
+ dialog("Saldos reales de caja",'<p>Usa el saldo final de cada mes de 2026 en pesos, con signo negativo si existe déficit. Enero ya está registrado. Diciembre sustituye la referencia provisional para medir la diferencia por conciliar.</p>'+
+ grid(names.slice(1).map((m,i)=>field('cash'+(i+1),m,data.actual[i+1])).join(''),'pmMonths')+
+ '<p>Se comparan con el simulador original. El plan 2027 conserva su apertura hasta que decidas cambiarla.</p>',
+ ()=>({...data,actual:[null,...range(11,i=>readNum('cash'+(i+1),true,-1e11))]}));
+}
+function bindEditors(){
+ const modal=el("pmEditor");
+ el('pmClose').onclick=el("pmCancel").onclick=()=>modal.close();
+ modal.onclose=()=>{el('pmInputs').oninput=null};
+ el('pm').addEventListener("click",e=>{
+  const action=e.target.closest('[data-pmedit]')?.dataset.pmedit;
+  if(action==='cash')editCash();else if(action)editItem(action)
+ });
+ el('pmReset').onclick=()=>dialog("Restablecer autopsia","<p>Se borrarán las capturas y los ajustes de la autopsia en este navegador. El plan 2027 conservará sus valores.</p>",()=>initial(),"Restablecer");
+ el("pmDownload").onclick=()=>{
+  const a=document.createElement('a');a.download="PORTA-autopsia-2026.json";
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+ };
+ el("pmUpload").onclick=()=>el("pmFile").click();
+ el("pmFile").onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{if(file.size>1500000)throw Error();const proposed=restore(JSON.parse(await file.text()));
+   dialog("Importar datos","<p>La información de este archivo sustituirá las capturas de la autopsia en este navegador.</p>",()=>proposed,"Importar")
+  }catch{el("pmSaved").textContent="Archivo no válido. Conservamos los datos actuales."}
+  e.target.value='';
+ };
+}
+
+// La cuota se considera completa tanto en el primer mes como en el último.
+function carList(){
+ return [
+  {name:'Kia',start:'2024-10-10',end:'2027-10-10',amount:24143.05},
+  {name:'Volvo',start:'2025-06-12',end:'2027-06-12',amount:22620.23},
+  {name:'Tesla',start:'2023-12-26',end:'2026-12-26',amount:25465.33}
+ ];
+}
+function carMonths(year,contracts=carList()){
+ return range(12,i=>{
+  const month=String(year)+'-'+String(i+1).padStart(2,'0');
+  return sum(contracts.map(c=>month>=c.start.slice(0,7)&&month<=c.end.slice(0,7)?Math.round(c.amount*100):0))/100;
+ });
+}
+
+function stockReview(inv){
+ const past=bal.inventory25, present=inv, nov=past[10], now=present[10];
+ const units25=8.9,units26=8.4,real25=data.prior/M/units25,real26=data.like/M/units26;
+ const volume=real25*(units26-units25)*M,mix=(real26-real25)*units26*M;
+ const avg=xs=>sum(xs.slice(0,11))/11;
+ const X=i=>31+i*41,Y=n=>122-95*n/Math.max(40*M,...past,...present);
+ const path=(xs,col)=>{
+  const pts=xs.map((v,i)=>v==null?'':X(i)+','+Y(v)).filter(Boolean).join(' ');
+  return '<polyline points="'+pts+'" fill="none" stroke="'+col+'" stroke-linecap="round" stroke-width="2.8" stroke-linejoin="round"/>'+xs.map((v,i)=>v==null?'':'<circle r="3.7" cx="'+X(i)+'" cy="'+Y(v)+'" stroke="white" stroke-width="1.3" fill="'+col+'"><title>'+names[i]+' · '+cell(v)+'</title></circle>').join('');
+ };
+ let svg='';
+ for(const v of [10,20,30,40])svg+='<path d="M24 '+Y(v*M)+' H500" stroke="#8296A9" opacity=".22" stroke-dasharray="3 3"/><text x="2" y="'+(Y(v*M)+4)+'">'+v+'</text>';
+ svg+=short.map((k,i)=>'<text x="'+X(i)+'" y="134" text-anchor="middle">'+k+'</text>').join('');
+ svg+=path(past,tone.blue)+path(present,tone.orange);
+ svg+='<text x="'+X(9)+'" y="'+(Y(present[9])-10)+'" text-anchor="middle" font-weight="750">'+num(present[9]/M,2)+'</text><text x="'+X(10)+'" y="'+(Y(past[10])+15)+'" text-anchor="middle" font-weight="720">'+num(past[10]/M,2)+'</text><text x="'+X(10)+'" y="'+(Y(now)-10)+'" text-anchor="middle" font-weight="750">'+num(now/M,2)+'</text>';
+ el('pmStock').innerHTML='<div class="pmPanelHead"><h2>Inventario y piezas vendidas</h2><span>Noviembre contra noviembre · ventas anuales sin remisiones</span></div>'+
+ '<div class="pmStockGrid"><div><div class="pmLegend">'+
+ '<span><i class="pmBlue"></i>Inventario 2025</span><span><i class="pmOrange"></i>2026</span><span>Millones de MXN</span></div>'+
+ '<svg id="pmInvChart" viewBox="0 0 510 142" role="img" aria-label="Inventario de enero a diciembre de 2025 y hasta '+(inv[11]===null?'noviembre':'diciembre')+' de 2026">'+svg+'</svg></div>'+
+ '<div><h3>Más dinero en inventario</h3><strong>'+mm(now-nov,true)+' <small>+'+pc((now/nov-1)*100)+'</small></strong>'+
+ '<p>En noviembre subió de '+mm(nov)+' a '+mm(now)+'. De enero a noviembre el promedio aumentó '+mm(avg(present)-avg(past))+'.</p>'+
+ '<p>Desde diciembre de 2025 aumentó <b>'+mm(now-past[11])+'</b>. Ese cambio se considera en el capital de trabajo.</p></div>'+
+ '<div><h3>Volumen vendido · tasa reportada</h3><strong>8.9 M → 8.4 M <small>−5.9%</small></strong>'+
+ '<p>Unas 500 mil piezas menos. El ingreso medio estimado por pieza pasó de '+cur(real25,2)+' a '+cur(real26,2)+'.</p>'+
+ '<p>El volumen explica <b>'+mm(volume,true)+'</b> y el precio y la mezcla de productos <b>'+mm(mix,true)+'</b> de la variación de ventas.</p></div></div>';
+ // Misma serie en la referencia OTB y en el comparativo del plan anterior.
+ pp.inv26=present.slice();
+ pp.diferencia=present.map((v,i)=>v===null?null:v-pp.meta[i]);
+ sourceTables();
+}
+
+// El calendario y las líneas comparten los mismos pagos. Las casillas controlan la visibilidad de cada serie, sin cambiar los importes.
+const payKeys=['slips','commercial','leasing','tools','dividends','presidency','payroll'];
+const describe=id=>driverDefs.find(x=>x[0]===id)[1];
+const lineNames={slips:'Remisiones',commercial:'Dir. Comercial',leasing:'Vehículos',tools:'Moldes',dividends:'Dividendos',presidency:'Presidencia',payroll:'Nómina adicional',paid:'Gasto total 2025–26',base:'Simulación sin estas salidas',adjusted:'Vencido hoy · referencia fija'};
+const lineColors={slips:'#2777AF',commercial:'#8465AD',leasing:'#39878B',tools:'#285083',dividends:'#B98028',presidency:'#A24B7D',payroll:'#769844',paid:'#14765F',base:'#2E3A47',adjusted:'#D98918',observed:'#15212F'};
+const drawn=new Set(['base','adjusted','paid']);
+const statusTag=(title,kind)=>'<span class="pmStatus '+kind+'"><i></i>'+title+'</span>';
+const enabledKeys=()=>payKeys.filter(k=>k!=='payroll'||result.impacts[k].filled);
+const lineCheck=id=>'<input type="checkbox" data-show="'+id+'" aria-label="Mostrar línea de '+lineNames[id]+'" '+(drawn.has(id)?'checked':'')+'>';
+const ink=id=>'style="--concept:'+lineColors[id]+'"';
+function salesCompare(title,start,end,description){
+ const max=Math.max(1,start,end),share=Math.max(0,Math.min(start,end)/max)*100,diff=end-start;
+ return '<div><h3>'+title+'</h3><b>'+mm(start)+' → '+mm(end)+'</b><div class="salesBand" title="'+description+'"><i style="width:'+share+'%"></i><i style="background:'+(diff>0?'#14765F':'#D98918')+'"></i></div><span>'+description+'</span></div>';
+}
+function syncLineControls(){
+ const keys=enabledKeys();
+ el('pm').querySelectorAll('[data-show]').forEach(c=>{c.checked=drawn.has(c.dataset.show);c.closest('label').classList.toggle('lineOn',c.checked)});
+ el('pmEvery').textContent=keys.every(k=>drawn.has(k))?'Ocultar desglose':'Mostrar desglose';
+
+}
+function showLines(){
+ if(view!=='monthly'){view='monthly';selected=12}
+ renderChartPM();syncLineControls();
+}
+function bindBlocks(){
+ el('pm').addEventListener('change',e=>{
+  const c=e.target;if(!c.dataset.show)return;
+  const id=c.dataset.show;
+  if(c.checked)drawn.add(id);else drawn.delete(id);
+  showLines();
+  if(c.closest('#pmLegend'))el('pmLegend').querySelector('[data-show="'+id+'"]')?.focus({preventScroll:true});
+ });
+ el('pm').addEventListener('click',e=>{
+  if(e.target.closest('#pmEvery')){
+   const keys=enabledKeys(),all=keys.every(k=>drawn.has(k));
+   for(const id of keys){if(all)drawn.delete(id);else drawn.add(id)}
+   showLines();
+  }
+  if(e.target.closest('#pmReviewFlow')){showDue();el('dueTrial').showModal()}
+  if(e.target.closest('#pmEditSales'))salesDialog();
+ });
+}
+function paymentCards(){
+ const {rows,all}=paymentsByPeriod(getHistory());
+ const keys=[...enabledKeys(),'paid'];
+ const year=(r,yr)=>{
+  const item=yr===2025?r.old:r.now;
+  const amt=item.active?exact(-item.total):item.available?'Excluido':'—';
+  return '<span class="payYear"><span>'+yr+'</span><b>'+amt+'</b></span>';
+ };
+ el('pmOverview').style.setProperty('--n',keys.length);
+ el('pmOverview').innerHTML=keys.map(id=>{
+  const r=id==='paid'?all:rows.find(k=>k.key===id);
+  const name=id==='paid'?'Gasto total':lineNames[id];
+  return '<label class="payCard" data-pay="'+id+'" '+ink(id)+' title="Mostrar u ocultar la línea de '+name+'"><span class="payHead">'+
+   '<span>'+lineCheck(id)+name+'</span><strong>'+(r.total==null?'—':exact(-r.total))+'</strong></span>'+
+   year(r,2025)+year(r,2026)+'</label>';
+ }).join('');
+ syncLineControls();
+}
+function blocks(){
+ paymentCards();
+ const keys=enabledKeys().sort((a,b)=>Math.abs(result.impacts[b].total)-Math.abs(result.impacts[a].total));
+ const total=Math.abs(result.known);
+ const bars=keys.map(id=>{
+  const v=result.impacts[id].total,share=total?Math.abs(v)/total*100:0;
+  return '<div class="payBar" data-use="'+id+'" '+ink(id)+'><div><span>'+lineNames[id]+'</span><b>'+exact(v)+'</b></div><div><i><s style="width:'+Math.min(100,share)+'%"></s></i><small>'+num(share,1)+'%</small></div></div>';
+ }).join('');
+ el('pmBridge').innerHTML='<div class="pmPanelHead"><div><h2>Impacto por concepto</h2><span>Salidas de 2026 · pesos y % del total</span></div></div><div class="pmLines"><div class="payBars">'+bars+'</div>'+
+  bridgeRow('Total de salidas de 2026',result.known,'pmTotal')+'</div>';
+}
+
+// Solo se simula la cobertura del vencido. No se usa un cierre presupuestado como efectivo.
+function showDue(){
+ const owner=clean(Math.max(0,Math.min(cut.due,planNow.s.limit)));
+ const target=clean(cut.due-owner);
+ el('pmDue').innerHTML='<div class="pmDueHead"><h2>¿Cómo cubrir lo vencido?</h2><span>Propuesta al último corte · MXN</span></div>'+
+ '<div class="pmDueRun"><div><span>Ya vencido</span><b>'+cur(cut.due,2)+'</b></div><em>−</em><div><span>Aportación propuesta</span><b>'+exact(owner)+'</b></div><em>=</em><div class="pmDueResult"><span>Cobranza necesaria</span><b>'+cur(target,2)+'</b></div><div class="pmDueFunds"><span>Por vencer</span><strong>'+cur(cut.current,2)+'</strong></div></div>'+
+ '<p>De los '+cur(cut.suppliers,2)+' por pagar, '+cur(cut.due,2)+' ya vencieron. La resina SAHEF forma parte del vencido.</p>';
+}
+
+// Estado de resultados de 2025 en MXN. Enero a diciembre y acumulado de la captura.
+// Las deducciones se guardan positivas. Los resultados conservan su signo.
+const er25={
+ gross:[10872795,6948231,14071834,14902871,13117884,15429362,13604791,11837006,12506032,8784806,13613353,11024363,145687522],
+ discount:[840317,737458,753356,748236,3613239,1499818,1253637,1662910,2149848,1768600,2825172,1620603,19473194],
+ sales:[10032478,6210772,13318478,14154635,9504645,13929544,12351155,10174096,10356184,7016205,10788180,9403760,127240134],
+ cost:[1947089,380573,4906309,1181440,4389657,19059350,6555858,16206472,4003492,3676192,5293258,2566361,70166052],
+ margin:[8085389,5830199,8412169,12973195,5114988,-5129807,5795297,-6032375,6352692,3340014,5494922,6837399,57074082],
+ payroll:[1724034,2467257,2377159,2643297,2280582,2737752,2178710,3133319,2219728,2811922,2315834,3852126,30741720],
+ oper:[666250,636866,883234,685243,735804,669397,519020,743606,675109,726216,661419,705860,8308024],
+ marketing:[117278,137209,138459,136525,140077,139386,139635,151475,153017,159838,159805,166973,1739678],
+ commercial:[334481,680916,370959,529742,374866,374239,425549,463667,334858,347074,345738,607778,5189866],
+ admin:[554882,665301,677517,755887,761117,788121,804022,802383,799268,812532,818884,818669,9058583],
+ freight:[482855,514557,665520,1097824,980443,980159,1057089,1027622,539989,327464,424258,847492,8945270],
+ rent:[468462,732814,424020,470333,470333,470333,470333,470333,470333,477897,477897,477897,5880982],
+ other:[542101,848538,1002605,704636,615655,725018,972919,457600,446849,688340,533955,595913,8134130],
+ fixed:[122485,192931,421891,201133,366442,484077,357847,264101,217977,279253,186858,237251,3332246],
+ managed:[385346,495795,397726,342738,195584,160875,515918,139291,189110,263079,275703,212473,3573636],
+ variable:[32504,157799,181474,153860,52115,75882,97799,47558,37304,136780,70644,85813,1129533],
+ expenses:[3217452,4563165,4469303,4916089,4347013,4913262,4679051,5088873,3676899,4305623,3751944,5773428,53702103],
+ ebit:[4867937,1267034,3942866,8057106,767975,-10043069,1116246,-11121249,2675793,-965609,1742978,1063971,3371979],
+ finance:[79219,112705,147609,238263,341786,111273,200093,296172,146013,250139,288419,224073,2435765],
+ bottom:[4788718,1154329,3795256,7818843,426189,-10154341,916153,-11417421,2529780,-1215749,1454559,839898,936215]
+};
+
+let erView='both',erFull=false;
+const erLists=[
+ ['gross','Ventas brutas'],['discount','Devoluciones y descuentos',-1],['sales','Ventas netas',1,'hsBand'],
+ ['cost','Costo directo',-1],['margin','Margen bruto',1,'hsBand'],['payroll','Nómina',-1],
+ ['oper','Sueldos · operaciones',-1,'erSub'],['marketing','Sueldos · mercadotecnia',-1,'erSub'],['commercial','Sueldos · comercial',-1,'erSub'],['admin','Sueldos · administración',-1,'erSub'],
+ ['freight','Fletes',-1],['rent','Rentas',-1],['other','Otros gastos',-1],
+ ['fixed','Otros · fijos',-1,'erSub'],['managed','Otros · gestionables',-1,'erSub'],['variable','Otros · variables',-1,'erSub'],
+ ['expenses','Gastos operativos',-1,'hsBand'],['ebit','Resultado operativo',1,'hsAmber'],['finance','Gastos financieros',-1],['bottom','Después de financieros',1,'hsHeavy']
+];
+function erComparison(a,b){
+ const percent=v=>num(v,1)+'%';
+ const diff=k=>b[k]-a[k], rate=k=>diff(k)*100/a[k];
+ const increase=diff('payroll')+diff('freight'),total=diff('expenses');
+ const label=(k,name)=>{
+  const before=a[k]*100/a.sales,after=b[k]*100/b.sales;
+  const change=after-before,stable=percent(before)===percent(after);
+  const sign=change<0?'−':'+';
+  const flag=stable?'Estable':sign+num(change,1)+' pp';
+  const value=Math.abs(diff(k))>=1000000?mm(Math.abs(diff(k))):cur(Math.abs(diff(k)));
+  const text=(diff(k)>0?'Subió ':diff(k)<0?'Bajó ':'Sin cambio ')+value+' ('+percent(rate(k))+')';
+  const track=(v,year)=>'<div class="erTrack"><span>'+year+'</span><i><s style="width:'+Math.min(100,v/30*100)+'%"></s></i><b>'+percent(v)+'</b></div>';
+  return '<div data-cost="'+k+'" class="erCost '+(stable?'steady':'')+'">'+
+   '<div class="erCostName"><b>'+name+'</b><strong title="'+num(change,3)+' puntos porcentuales">'+flag+'</strong></div>'+
+   track(before,2025)+track(after,2026)+'<div class="erGrowth">'+text+'</div></div>';
+ };
+ const head='<div class="erSummary"><strong>'+percent(100*increase/total)+'</strong><div><b>del aumento de los gastos operativos corresponde a nómina y fletes.</b><span>De los '+mm(total)+' adicionales, '+mm(increase)+' corresponden a estas dos partidas.</span></div>'+
+  '<div class="erRate"><span>Ventas netas</span><b>+'+percent(rate('sales'))+'</b></div>'+
+  '<div class="erRate"><span>Gastos operativos</span><b>+'+percent(rate('expenses'))+'</b></div></div>';
+ const panel='<section class="erFactors" aria-label="Gastos como porcentaje de ventas netas"><div class="erFactorsHead">Gasto como % de ventas netas</div><div class="erCostList">'+
+  label('payroll','Nómina')+label('freight','Fletes')+label('other','Otros gastos')+label('finance','Gastos financieros')+'</div>'+
+  '<div class="erUnits">pp = puntos porcentuales. Porcentajes redondeados a un decimal.</div></section>';
+ return {head,panel};
+}
+function historyResults(){
+ const both=erView==='both',old=erView==='25',src=old?er25:er26;
+ const sub=(v,n=11)=>sum(v.slice(0,n));
+ const yearToNov=er=>Object.fromEntries(Object.entries(er).map(([key,v])=>[key,sub(v)]));
+ const prior=yearToNov(er25),now=yearToNov(er26);
+ const fmt=(n,show=false)=>n==null?'—':(n<0?'−':show&&n>0?'+':'')+num(n);
+ const pct=(v,b)=>(v<0?'−':'')+num(v*100/b,1)+'%';
+ const cell=(v,b,c='')=>'<td class="'+c+'">'+fmt(v)+'<small>'+pct(v,b)+'</small></td>';
+ const change=(x,y)=>'<td class="erChange '+(y>x?'erPos':y<x?'erNeg':'')+'">'+fmt(y-x,true)+'</td>';
+ const periods=both?['Ene–nov 2025','Ene–nov 2026','Cambio en el ER']:short.map((m,i)=>i===11&&!old?'Dic. PPTO':m).concat('Total');
+ const content=erLists.filter(([k,v,s,cls])=>cls!=='erSub'||erFull).map(([key,label,sign=1,cls=''])=>{
+   const a=prior[key]*sign,b=now[key]*sign;
+   const cells=both?cell(a,prior.sales)+cell(b,now.sales)+change(a,b):
+    src[key].map((v,i)=>cell(v*sign,src.sales[i],i===11&&!old?'erDec':'')).join('');
+   return '<tr data-er-key="'+key+'" class="'+cls+'"><td>'+label+(key==='gross'&&!both?' ¹':'')+'</td>'+cells+'</tr>';
+ }).join('');
+ const title=both?'Estado de resultados · 2025 y 2026':'Estado de resultados · 20'+erView;
+ const subtitle=(both?'Enero a noviembre de ambos años · ':'')+'Pesos · % sobre ventas netas'+(!both&&!old?' · diciembre de 2026 presupuestado':'');
+ const header='<div class="pmPanelHead"><div><h2>'+title+'</h2><span>'+subtitle+'</span></div><div class="hsTools"><button id="erDetails" aria-expanded="'+erFull+'" class="pmLink">'+(erFull?'Resumir':'Desglosar gastos')+'</button><div class="pmSwitch">'+[['both','Comparativo'],['25','2025'],['26','2026']].map(([k,s])=>'<button data-er-view="'+k+'" aria-pressed="'+(k===erView)+'">'+s+'</button>').join('')+'</div></div></div>';
+ const table='<div class="pmWrap"><table class="hsTable '+(both?'erCompare':'erMonth')+'"><thead><tr><th>Concepto</th>'+periods.map(n=>'<th>'+n+'</th>').join('')+'</tr></thead><tbody>'+content+'</tbody></table></div>';
+ if(both){
+  const {head,panel}=erComparison(prior,now);
+  el('pmER').innerHTML=header+head+'<div class="erLayout">'+table+panel+'</div>';
+ }else{
+  const note=old?'¹ En 2025, el acumulado de ventas brutas de la fuente difiere en '+mm(sub(er25.gross,12)-er25.gross[12])+' de la suma mensual. Se conserva el acumulado reportado.':'¹ Diciembre 2026 proyecta '+cur(dic26.sales)+' de ventas netas, con costo de 50% y fletes de 7%. Se mantienen los descuentos en pesos y las demás partidas del mes. El total 2026 suma los doce meses.';
+  el('pmER').innerHTML=header+table+'<div class="erFoot">'+note+'</div>';
+ }
+}
+
+// Los importes se muestran como pagos. El motor de caja conserva el signo de cada salida.
+function paymentsByPeriod(a) {
+ const yearly=(g,ids)=>{
+   const lines=g.rows.filter(k=>ids.includes(k.id));
+   const known=lines.filter(k=>k.q.enabled&&k.filled);
+   const monthly=range(12,m=>clean(-sum(known.map(k=>k.dated[m]))));
+   const total=known.length?clean(-sum(known.map(k=>k.total))):null;
+   return {monthly,total,available:lines.length>0,active:!!known.length};
+ };
+ const row=(label,ids,cls='',key='')=>{
+  const old=yearly(a.old,ids),now=yearly(a.now,ids);
+  return {label,ids,cls,key,old,now,total:old.active||now.active?clean((old.total||0)+(now.total||0)):null};
+ };
+ const ids=payKeys,base=ids.filter(k=>k!=='presidency');
+ const prior=row('Subtotal sin Presidencia',base,'hsBand','subtotal');
+ const presidency=row('Gastos de Presidencia',['presidency'],'','presidency');
+ const all=row('Total de salidas',ids,'hsHeavy','total');
+ const foot=[prior,presidency,all];
+ const details=base.filter(k=>k!=='payroll'||a.now.rows.some(x=>x.id===k&&x.filled)).map(id=>row(describe(id),[id],'',id));
+ return {rows:details.concat(foot),all,prior,presidency};
+}
+function cashMatrix(a){
+ const {rows,all,prior,presidency}=paymentsByPeriod(a);
+ const map=Object.fromEntries(rows.map(r=>[r.key,r]));
+ const item=(id,yr)=>{
+   const q=(yr===2026?data.items:data.items25)[id];
+   if(!q)return '—';
+   const v=impact({...q,enabled:true}),raw=yr===2025||q.mode==='split'?Math.abs(v.total):q.amount;
+   return '<button type="button" class="whereEdit" data-y="'+yr+'" data-hist-edit="'+id+'" aria-label="Editar '+describe(id)+' de '+yr+'">'+(v.filled?exact(raw):'Capturar')+icon+'</button>';
+ };
+ const amount=v=>v==null?'—':exact(v);
+ const period=(id)=>{
+  const q=data.items[id];
+  if(!q.enabled)return 'Excluido';
+  if(!result.impacts[id].filled)return '<em>Pendiente</em>';
+  if(q.mode==='monthly')return short[q.start]+'–'+short[q.end].toLowerCase()+' · mensual';
+  if(q.mode==='once')return names[q.start];
+  if(q.mode==='split')return 'Por mes';
+  if(q.mode==='undated')return 'Sin mes';
+  const months=q.months.map((x,i)=>x?i:null).filter(i=>i!=null),parts=[];
+  months.forEach(m=>{const x=parts.at(-1);if(x&&x.b===m-1)x.b=m;else parts.push({a:m,b:m})});
+  return parts.map(({a,b})=>short[a]+(a===b?'':'–'+short[b].toLowerCase())).join(' y ');
+ };
+ const row=id=>{
+  const r=map[id],label=id==='payroll'?'Nómina adicional':describe(id);
+  return '<tr data-dest="'+id+'"><td><i '+ink(id)+'></i>'+label+'</td><td>'+item(id,2025)+'</td><td>'+item(id,2026)+'</td><td>'+period(id)+'</td><td>'+amount(r?.now.active?-r.now.total:null)+'</td><td>'+amount(r?.total==null?null:-r.total)+'</td></tr>';
+ };
+ const total=(r,label,cls)=>'<tr class="'+cls+'"><td>'+label+'</td><td>'+amount(r.old.total)+'</td><td colspan="2"></td><td>'+amount(-r.now.total)+'</td><td>'+amount(-r.total)+'</td></tr>';
+ const lines=['slips','commercial','dividends','payroll','leasing','tools'].map(row).join('')+total(prior,'Sin Presidencia','whereSub')+row('presidency')+total(all,'Efecto neto','whereNet');
+ el('pmMatrix').innerHTML='<div class="pmPanelHead"><div><h2>¿A dónde se fue el dinero?</h2><span>Salidas en MXN · efecto de 2026</span></div><strong>'+mm(-all.now.total)+'</strong></div>'+
+ '<div class="pmWrap"><table id="pmDestinations" aria-label="Salidas y efecto en caja"><thead><tr><th>Partida</th><th>Salidas 2025</th><th>Importe 2026</th><th>Periodo 2026</th><th>Efecto 2026</th><th>Total 2025–26</th></tr></thead><tbody>'+lines+'</tbody></table></div>'+
+ '<div class="whereNote"><b>'+mm(prior.now.total||0)+' antes de Presidencia.</b> '+(presidency.now.active?'Con '+mm(presidency.now.total)+' de Presidencia, las salidas de 2026 suman '+exact(all.now.total)+'. ':'')+(result.pending?'Falta cuantificar cualquier pago de nómina por encima del presupuesto. ':'')+'La resina de SAHEF sigue pendiente de pago y figura en proveedores vencidos.</div>';
+}
+
+function renderSchedule(a){
+ const y=histYear,is25=y===2025,g=is25?a.old:a.now;
+ const {rows,all}=paymentsByPeriod(a);
+ const value=n=>n==null?'—':(n<-.005?'−':'')+num(n/1000,1);
+ const cell=(v,cls='')=>'<td class="'+cls+(v===0?' hsZero':'')+'" title="'+(v==null?'Sin dato':cur(v,2))+'">'+value(v)+'</td>';
+ const order=(old,series,now,total)=> (is25?series+old:old+series)+now+total;
+ const table=(label,old,series,now,total,cls='',id='')=>'<tr class="'+cls+'" data-block="'+id+'"><td>'+label+'</td>'+order(cell(old,'mxYear'),series.map(n=>cell(n)).join(''),cell(now,'mxYear'),cell(total,'mxFull'))+'</tr>';
+ const flows=rows.map(r=>{
+   const side=is25?r.old:r.now;
+   return table(r.label,r.old.total,side.active?side.monthly:blank(),r.now.total,r.total,r.cls,r.key);
+ }).join('');
+ const opening=is25?0:all.old.total||0;
+ const running=g.running.map((n,i)=>clean(opening-n-(i===11?g.unassigned:0)));
+ const accumulated=table('Acumulado mensual',null,running,null,null,'hsAmber','running');
+ const prev=monthly[0].end,firsts=blank();
+ firsts[10]=source.start;firsts[11]=prev;
+ for(let i=1;i<10;i++)firsts[i]=a.observed[i-1];
+ const cut=v=>v.slice(is25?0:12,is25?12:24);
+ const net=cut(a.net),move=cut(a.movement),real=cut(a.observed);
+ const refRow=(label,xs,annual)=>'<tr><td>'+label+'</td>'+xs.map(n=>cell(n)).join('')+cell(annual)+'</tr>';
+ const reference=refRow('Capital de trabajo',net,net[11])+refRow('Efecto indicativo en caja',move,clean(sum(move.filter(v=>v!=null))))+(is25?refRow('Saldo inicial de caja',firsts,null)+refRow('Saldo final de caja',real,real[11]):'');
+ const tabs='<div class="pmSwitch">'+[2025,2026].map(n=>'<button aria-pressed="'+(n===y)+'" data-hist-year="'+n+'">'+n+'</button>').join('')+'</div>';
+ const monthHead=short.map(m=>'<th>'+m+'</th>').join('');
+ const head=order('<th class="mxYear">2025</th>',monthHead,'<th class="mxYear">2026</th>','<th class="mxFull">Total del<br>periodo</th>');
+ const note=is25?'Cada pago anual sin fecha se reparte en doce meses. Las cuotas de Volvo se suman a las de Kia y Tesla desde junio.':'El acumulado inicia con las salidas de 2025. El reparto inicial considera remisiones hasta octubre. Los demás importes anuales sin fecha se distribuyen de enero a septiembre y en diciembre.';
+ el('pmSchedule').innerHTML='<div class="pmPanelHead"><div><h2>Flujo de caja por bloque · '+y+'</h2><span>Calendario de salidas · '+y+' · miles de MXN</span></div><div class="hsTools">'+tabs+'</div></div>'+
+ '<div class="pmWrap"><table class="hsTable mxMonths"><thead><tr><th>Bloque</th>'+head+'</tr></thead><tbody>'+flows+accumulated+'</tbody></table></div>'+
+ '<div class="hsFoot"><span>'+note+' '+(Math.abs(g.unassigned)>.005?cur(-g.unassigned,2)+' sin mes se incluyen al cierre anual. ':'')+'Un guion indica que no hay importe registrado.</span></div>';
+ const detail=(id,title,right,rows,extra='')=>'<details id="'+id+'" class="pmDetails"><summary><span>'+title+'</span><span class="pmMore">'+right+'</span></summary><div class="pmWrap"><table class="hsTable"><thead><tr><th>Concepto</th>'+monthHead+'<th>Año / cierre</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+extra+'</details>';
+ el('pmSchedule').insertAdjacentHTML('beforeend',detail('pmRefs','Caja y capital de trabajo · '+y,'Ver referencia',reference,'<div class="mxExplain">Estos saldos son independientes de las salidas por bloque.'+(is25?'':' <button class="pmLink" id="pmReviewFlow">Simular vencidos</button>')+'</div>'));
+}
+function bindHistory(){
+ el('pm').addEventListener('click',e=>{
+  const btn=e.target.closest('button');if(!btn)return;
+  const o=btn.dataset;
+  if(o.histEdit)editItem(o.histEdit,+o.y);
+  if(o.histYear){histYear=+o.histYear;renderSchedule(getHistory())}
+  if(btn.id==='hsSales')el('pmER').scrollIntoView({block:'start',behavior:'smooth'});
+  if(o.erView){erView=o.erView;historyResults()}
+  if(btn.id==='erDetails'){erFull=!erFull;historyResults()}
+ });
+}
+
+let histYear=2026;
+const expenseOrder=['commercial','slips','leasing','tools','dividends','payroll','presidency'];
+const shortNames={commercial:'Dir. Comercial',slips:'Remisiones',leasing:'Vehículos',tools:'Moldes',dividends:'Dividendos',payroll:'Nómina adicional',presidency:'Presidencia'};
+const clean=n=>Math.round(n*100)/100;
+const queueTotal=a=>a.map((_,i)=>clean(sum(a.slice(0,i+1))));
+const fmtSmall=n=>n==null?'—':(n<-.005?'−':'')+num(n/M,2);
+function getHistory(){
+ const schedule=y=>{
+  const items=y===2025?data.items25:data.items;
+  const rows=expenseOrder.filter(id=>items[id]).map(id=>({id,...impact(items[id]),q:items[id]}));
+  const dated=range(12,i=>clean(sum(rows.map(k=>k.dated[i]))));
+  return {rows,dated,total:clean(sum(rows.map(k=>k.total))),unassigned:clean(sum(rows.map(k=>k.undated))),running:queueTotal(dated)};
+ };
+ const old=schedule(2025),now=schedule(2026);
+ const joined=(key,dec)=>[...bal[key+'25'],...bal[key+'26'].slice(0,11),dec];
+ const ar=joined('clients',data.decAR),ap=joined('vendors',data.decAP),inv=joined('inventory',data.decInv);
+ const net=ar.map((a,i)=>a==null||ap[i]==null||inv[i]==null?null:a+inv[i]-ap[i]);
+ const movement=net.map((n,i)=>i===0||n==null?null:net[i-1]-n);
+ const observed=[...data.actual25.slice(0,10),monthly[0].end,monthly[1].end,monthly[2].end,...data.actual.slice(1)];
+ const payments=[...old.dated,...now.dated];
+ return {old,now,ar,ap,inv,net,movement,observed,payments,running:queueTotal(payments)};
+}
+function renderHistory(){
+ const a=getHistory();
+ cashMatrix(a);
+ renderSchedule(a);
+ historyResults();
+}
+
+// La posición de hoy, la referencia de apertura y los flujos mensuales usan el mismo escenario.
+function reconcilePlan(){
+ const a=planNow,s=a.s,p=motor.immediate(s),yr=a.yr,tot=k=>motor.tot(yr,k);
+ const extra=(s.goal?tot("bridge"):0)+a.backed;
+ const expected=a.s.open+a.fcf+a.drawn+extra-a.paid;
+ const ok=Math.abs(expected-a.close)<.01&&Math.abs(tot('pastPaid')-p.due)<.01&&Math.abs(a.drawn-a.paid-a.balance)<.01&&Math.abs(p.owner+p.target-p.due)<.01&&yr.every((r,i)=>Math.abs(r.cash-((i?yr[i-1].cash:s.open)+r.fcf+r.draw+r.backed+(s.goal?r.bridge:0)-r.pay))<.01);
+ el('pm').dataset.checked=String(ok);
+}
+function syncHistoryToPlan(){
+ const next=calc(data),prior=result;
+ // Solo la variación de la reconstrucción se transmite. Se conserva el arrastre base editable.
+ const variation=next.estimate-prior.estimate;
+ if(Math.abs(variation)>.0049&&data.actual[11]==null){
+  planState.open=clean(planState.open+variation);
+  refreshPlan();
+ }
+ result=next;
+}
+
+
+function clearAnnex(){
+ el("hsPrint25")?.remove();el("hsPrint26")?.remove();el("hsAnnex")?.remove();
+}
+function printDetail(){
+ if(el("pm").hidden)return;
+ clearAnnex();
+ const y=histYear,mode=erView,full=erFull;
+ const a=getHistory();
+ const annex=document.createElement('div');annex.id='hsAnnex';annex.className='paperPages';
+ const title=(t,s)=>'<div class="paperTitle"><h2>'+t+'</h2><span>'+s+'</span></div>';
+ const detach=(target,id)=>{
+  const panel=el(target).cloneNode(true);panel.id=id;panel.classList.add('printCopy');
+  panel.querySelectorAll('button.pmLink,.pmSwitch,.hsTools,#pmRefs').forEach(n=>n.remove());
+  panel.querySelectorAll('[id]').forEach(n=>n.removeAttribute("id"));
+  panel.querySelectorAll(".pmPanelHead span").forEach(n=>n.textContent=n.textContent.replace(' · elige una partida para editar sus meses',''));
+  return panel;
+ };
+ histYear=2025;renderSchedule(a);
+ const c1=detach('pmSchedule','hsPrint25');
+ histYear=2026;renderSchedule(a);
+ const c2=detach('pmSchedule','hsPrint26');
+ histYear=y;renderSchedule(a);
+ const sched=el("pmSchedule");
+ sched.before(c1,c2);
+ for(const v of ['25','26']){
+  erView=v;erFull=true;historyResults();
+  const pp=detach('pmER','hx'+v);
+  pp.querySelector('.pmPanelHead h2').textContent='Estado de resultados · 20'+v;
+  pp.querySelector('.pmPanelHead span').textContent='Pesos · proporción de las ventas netas'+(v==='26'?' · diciembre presupuestado':'');
+  pp.querySelector('.erBoxes')?.remove();pp.querySelector('.erNotes')?.remove();
+  pp.insertAdjacentHTML('beforeend','<div class="erBreak"><b>Ventas netas de '+(v==='26'?'2026 con diciembre en PPTO':'2025')+' &nbsp; '+cur((v==='26'?er26:er25).sales[12])+'</b><p>Los gastos y costos se muestran con signo negativo. Las subpartidas se incluyen como detalle y no se vuelven a sumar.</p></div>');
+  annex.appendChild(pp);
+ }
+ erView='both';erFull=false;historyResults();
+ const plan=document.createElement('section');plan.className='printCopy planPrint pmPanel';
+ const cloneTable=(sel,cls='')=>'<table class="'+cls+'">'+(document.querySelector(sel)?.innerHTML||'')+'</table>';
+ const today=motor.immediate(planNow.s);
+ plan.innerHTML=title('PPTO 2027 · Estado de resultados','Pesos · % sobre ventas netas')+cloneTable('#pptoRefRows .sourceWide table','ppEr')+
+ title('OTB 2027 · inventario objetivo','Pesos y días de cobertura')+cloneTable('#stockRefRows .sourceWide table','ppStock')+
+ title('Préstamo del dueño · calendario propuesto','Pesos · pagos sujetos a disponibilidad de caja')+cloneTable('#ownerAmort','ppLoan')+
+ '<div class="erFoot">Para cubrir los '+cur(today.due,2)+' vencidos se propone una aportación de '+cur(today.owner,2)+' y cobranza por '+cur(today.target,2)+'. La cuota es una propuesta sin intereses. La caja proyectada permite devolver '+cur(planNow.paid,2)+' en 2027. Saldo pendiente al cierre de '+cur(planNow.balance,2)+'. El ahorro de nómina ya forma parte del presupuesto.</div>';
+ annex.appendChild(plan);document.querySelector('#pm .pmPage').appendChild(annex);
+ window.addEventListener('afterprint',()=>{clearAnnex();erView=mode;erFull=full;historyResults();},{once:true});
+}
+window.addEventListener("beforeprint",printDetail);
+
+init();
+})();
+</script>
 </body>
 </html>
